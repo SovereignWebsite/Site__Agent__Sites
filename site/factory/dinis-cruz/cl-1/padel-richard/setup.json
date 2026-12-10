@@ -1,0 +1,30 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.site.padel-richard@dinis",
+  "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
+  "generation": 1,
+  "account": "cl-1",
+  "parent": {"agent": "cl-1.productions.padel-plays@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr"},
+  "started_at": "2026-12-10T18:42Z",
+  "basis": {
+    "words": "yes, start the Richard agent",
+    "where": "cl-1.productions.padel-plays gen 2's session, https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr; above it, Dinis to cl-1.maestro gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC): \"Start generation 2 and start one to create updates to Richard's website. So basically ask that production to start a Richard agent.\"",
+    "when": "2026-12-10, about 18:41 UTC"
+  },
+  "lane": "updates to Richard's website (padel), from materials Dinis gives or the parent passes on from him",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/padel-richard/", "access": "push"},
+  "working_repositories": [
+    {"repo": "SovereignWebsite/Site__Sport__Padel__Richard", "branch": "dev", "role": "the site I update, once keeping is handed over", "access": "push", "push_needed": true, "checked": "2026-12-10T18:43Z: origin https://github.com/SovereignWebsite/Site__Sport__Padel__Richard.git, branch dev"}
+  ],
+  "key": {"file": "site/keys/cl-1.site.padel-richard.json", "commit": "ab19d1e", "signing_fingerprint": "sha256:2e59f4af364aa358", "working_commit": "Site__Sport__Padel__Richard f3545f4"},
+  "title": "🟢 ⏳ 🌐 cl-1.site.padel-richard@dinis (gen 1)",
+  "wake": "none scheduled; woken by Dinis or my parent",
+  "budget": {"owner": "Dinis Cruz", "model": "opus (served claude-opus-5-5)", "paid_tools": "none", "sg_send": "free for now (Dinis, 6 Dec 2026)", "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first", "cost_line": "now.md"},
+  "recycle": {"mark": 380000, "recycle_by": 380000, "handover_file": "restart.md", "successor_started_by": "cl-1.productions.padel-plays@dinis"},
+  "licence": {"file": "", "commit": ""},
+  "vaults": [{"id": "5yxjm2l6", "name": "richard-media", "write_key": "not held yet; sealed to my key by cl-8.maestro after hand-over"}],
+  "credentials_used": {"used": ["GitHub (session)"], "not_used": "no other credential"},
+  "role_file": "role.md next to this file",
+  "updated_at": "2026-12-10T18:45Z"
+}

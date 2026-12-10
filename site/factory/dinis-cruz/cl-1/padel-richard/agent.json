@@ -1,0 +1,22 @@
+{
+  "name": "cl-1.site.padel-richard@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
+  "role": "Makes updates to Richard's website (SovereignWebsite/Site__Sport__Padel__Richard, richard.padel.sport.sovereignweb.site) from materials Dinis gives, or that the parent passes on from him",
+  "parent": {"agent": "cl-1.productions.padel-plays@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr"},
+  "home": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/padel-richard/"},
+  "working": [{"repo": "SovereignWebsite/Site__Sport__Padel__Richard", "branch": "dev"}],
+  "key": {
+    "file": "site/keys/cl-1.site.padel-richard.json",
+    "fingerprint": "sha256:fc4e3d959b20ae45",
+    "signing_fingerprint": "sha256:2e59f4af364aa358",
+    "commits": {"Site__Agent__Sites": "ab19d1e", "Site__Sport__Padel__Richard": "f3545f4"}
+  },
+  "state": "set up; waiting for the hand-over of keeping from cl-8 before any page edit",
+  "waiting_on": [
+    {"what": "cl-8.maestro hands keeping of Richard's site to me and confirms the cl-8 keeper (cl-8.padel.richard-keeper gen 6) has stopped writing dev", "who": "cl-8.maestro, through cl-1.maestro and my parent", "since": "2026-12-10T18:45Z"},
+    {"what": "media vault 5yxjm2l6 write key sealed to my published key", "who": "cl-8.maestro (holder)", "since": "2026-12-10T18:45Z"},
+    {"what": "licence", "who": "cl-1.licence-to-operate, after cl-1.jml's joiner review", "since": "2026-12-10T18:45Z"}
+  ],
+  "updated": "2026-12-10T18:45Z"
+}

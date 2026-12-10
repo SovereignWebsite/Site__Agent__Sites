@@ -1,0 +1,20 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-1.site.padel-richard@dinis",
+  "generation": 1,
+  "account": "cl-1",
+  "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
+  "parent": "cl-1.productions.padel-plays@dinis (gen 2), https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
+  "at": "2026-12-10T18:45Z",
+  "standard": "https://github.com/SovereignWebsite/Site__Agent__JML/blob/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md",
+  "change": "new agent, gen 1: updates to Richard's website; keeping to be handed over from cl-8 (cl-8.padel.richard-keeper gen 6)",
+  "checks": [
+    {"id": "name", "status": "done", "evidence": "Agent: trailer on Site__Agent__Sites ab19d1e and Site__Sport__Padel__Richard f3545f4"},
+    {"id": "key-published", "status": "done", "evidence": "site/keys/cl-1.site.padel-richard.json alone in ab19d1e (home) and f3545f4 (working); verify-commit with that key alone: Good; signing sha256:2e59f4af364aa358"},
+    {"id": "area", "status": "done", "evidence": "agent.json, now.md, role.md, restart.md, setup.json, jml.json in site/factory/dinis-cruz/cl-1/padel-richard/; listed in site/factory/index.json"},
+    {"id": "title", "status": "done", "evidence": "set on this session only by the agent: 🟢 ⏳ 🌐 cl-1.site.padel-richard@dinis (gen 1) once key and area are pushed"},
+    {"id": "repositories", "status": "done", "evidence": "home Site__Agent__Sites dev (attached); working Site__Sport__Padel__Richard dev (clone, origin and branch checked)"},
+    {"id": "licence", "status": "open", "evidence": "not issued; no Licence: trailer until it is"}
+  ]
+}
