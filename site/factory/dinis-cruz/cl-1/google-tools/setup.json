@@ -134,6 +134,6 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T14:34Z",
+ "updated_at": "2026-12-11T14:33Z",
  "first_push": "no push to any Site__Tool__Google__* repository yet; the first needs Dinis's yes in this session (his approval of add_repo with push access for that repository)"
 }
