@@ -6,9 +6,9 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - Ask Dinis in this session what comes first; the state of the sites is in state-of-sites.md next to this file.
-- JML review asked of cl-1.jml gen 3 (session_018yvwtMfaF7Q3TT3L9hfrmr); cl-1.licence-to-operate gen 4 told (session_018yvwtMuk2hgB66c4ojiTc6).
-- Contacts and AppData repositories and DNS: cl-1.infra gen 2, on Dinis's word in infra's session.
-- Keeper hand-over note for cl-2's and b's maestros sent to cl-1.maestro to relay.
+- JML review by cl-1.jml gen 3 (session_018yvwtMfaF7Q3TT3L9hfrmr): conditions in Site__Agent__JML 809dc5b; GT1 and GT2 met in the commit after b77f71c. Then licence from cl-1.licence-to-operate gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
+- Site__Tool__Google__Contacts and Site__Tool__Google__Appdata made by cl-1.infra gen 2 (IaC 741f6e5); appdata DNS and certificate pending. First push to any site repository waits on Dinis's yes here (add_repo push).
+- Keeper change: note sent at 14:28Z to cl-1.maestro to relay to cl-2's and b's maestros; earlier keepers (cl-2.mail.dev, b.calendar, a.drive/cl-3.drive) not yet confirmed told.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

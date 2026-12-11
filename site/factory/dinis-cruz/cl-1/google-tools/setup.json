@@ -12,11 +12,11 @@
  "basis": {
   "words": "yes start the google conductor and tools agents",
   "where": "cl-1.maestro gen 2's session, session_018yvwtQ8JszmVNHVrwRPTPC",
-  "when": "about 2026-12-11T14:22Z (as relayed; this session was created 14:22:37Z)",
-  "event": "unknown: the start prompt gives no event id",
-  "seen": "relayed by cl-1.maestro gen 2 in the start prompt (not read first hand)"
+  "when": "2026-12-11T14:22:00Z",
+  "event": "ce8ecce9-9d49-409f-bdc2-51749015d621",
+  "seen": "relayed by cl-1.maestro gen 2 in the start prompt; time and event id as read at source by cl-1.jml gen 3 (JML review, Site__Agent__JML 809dc5b), not by me"
  },
- "relayed_intent": "Dinis's words in cl-1.gcp's session (session_018yvwtNsiX2th9DHAaRWn9Y) at about 13:19 UTC on 11 Dec 2026: \"can you also ask for the creation of the agent that manages https://gmail.google.tool.sovereignweb.site/ https://calendar.google.tool.sovereignweb.site/ and new ones for https://contacts.google.tool.sovereignweb.site/ and https://chat.google.tool.sovereignweb.site/\"; and at about 14:05 to 14:08 UTC for appdata.google.tool.sovereignweb.site: \"let's see how it works ... we are going to be very clear that this is a legit app and not affiliated with Google; also at the start this is going to be mainly used by us and our team\". Both relayed by cl-1.maestro gen 2, not read first hand.",
+ "relayed_intent": "Dinis's words in cl-1.gcp's session (session_018yvwtNsiX2th9DHAaRWn9Y) at 2026-12-11T13:19:04Z (event 69084120): \"can you also ask for the creation of the agent that manages https://gmail.google.tool.sovereignweb.site/ https://calendar.google.tool.sovereignweb.site/ and new ones for https://contacts.google.tool.sovereignweb.site/ and https://chat.google.tool.sovereignweb.site/\"; and at 2026-12-11T14:17:01Z (event a82c6dce-3787-4d30-97f9-e822d846a39a) for appdata.google.tool.sovereignweb.site: \"let's see how it works ... we are going to be very clear that this is a legit app and not affiliated with Google; also at the start this is going to be mainly used by us and our team\" (the start prompt said ~14:05 to 14:08). Relayed by cl-1.maestro gen 2; times and event ids as read at source by cl-1.jml gen 3, not by me.",
  "start_prompt": "site/factory/dinis-cruz/cl-1/google-tools/start-prompt.md",
  "lane": "keeper of the Google tool sites gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site, each clearly not affiliated with Google",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
@@ -29,13 +29,62 @@
   "push_works": "283ca6b"
  },
  "working_repositories": [
-  {"repo": "SovereignWebsite/Site__Tool__Google__Gmail", "branch": "dev", "role": "gmail site", "access": "read", "push_needed": false, "checked": "38b8567"},
-  {"repo": "SovereignWebsite/Site__Tool__Google__Calendar", "branch": "dev", "role": "calendar site", "access": "read", "push_needed": false, "checked": "16ef420"},
-  {"repo": "SovereignWebsite/Site__Tool__Google__Chat", "branch": "dev", "role": "chat site", "access": "read", "push_needed": false, "checked": "a61be32"},
-  {"repo": "SovereignWebsite/Site__Tool__Google__Drive", "branch": "dev", "role": "drive site", "access": "read", "push_needed": false, "checked": "1ff5fbd"},
-  {"repo": "SovereignWebsite/Site__Tool__Google__Contacts", "branch": "dev", "role": "contacts site (to be made by cl-1.infra)", "access": "read", "push_needed": false, "checked": "not yet: repository does not exist"},
-  {"repo": "SovereignWebsite/Site__Tool__Google__AppData", "branch": "dev", "role": "appdata site (to be made by cl-1.infra)", "access": "read", "push_needed": false, "checked": "not yet: repository does not exist"},
-  {"repo": "SovereignWebsite/Site__Agent__GCP", "branch": "dev", "role": "estate notes and the appdata test page (cl-1.gcp's area)", "access": "read", "push_needed": false, "checked": "b1692d5"}
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+   "branch": "dev",
+   "role": "gmail site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "38b8567"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
+   "branch": "dev",
+   "role": "calendar site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "16ef420"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Chat",
+   "branch": "dev",
+   "role": "chat site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "a61be32"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Drive",
+   "branch": "dev",
+   "role": "drive site",
+   "access": "read",
+   "push_needed": false,
+   "checked": "1ff5fbd"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Contacts",
+   "branch": "dev",
+   "role": "contacts site, made by cl-1.infra gen 2 (IaC 741f6e5)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "not yet read by me; infra reports dev 9604f8a"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Appdata",
+   "branch": "dev",
+   "role": "appdata site, made by cl-1.infra gen 2 (IaC 741f6e5)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "not yet read by me; infra reports dev b9e2d53"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__GCP",
+   "branch": "dev",
+   "role": "estate notes and the appdata test page (cl-1.gcp's area)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "b1692d5"
+  }
  ],
  "key": {
   "file": "site/keys/cl-1.google.tools.json",
@@ -43,7 +92,7 @@
   "signing_fingerprint": "sha256:1f9ae121ad360a95",
   "previous_generations": "none"
  },
- "title": "🟢 🙋 🌐 cl-1.google.tools@dinis (gen 1)",
+ "title": "🟡 🙋 🌐 cl-1.google.tools@dinis (gen 1) (🟡 🙋: waiting on Dinis in this session for what comes first)",
  "wake": "none scheduled; woken by Dinis or cl-1.maestro",
  "budget": {
   "owner": "Dinis Cruz",
@@ -75,11 +124,16 @@
    "Claude Docs connector",
    "proxy credential for api.mistral.ai",
    "proxy credential for dev.send.sgraph.ai",
-   "gcloud, gsutil and bq CLIs"
+   "gcloud, gsutil and bq CLIs",
+   "environment variable OPENROUTER_API_KEY",
+   "environment variable OPEN_ROUTER_KEY",
+   "environment variable PT_PILOT_ACCESS_KEY",
+   "environment variable SG_SEND_ACCESS_TOKEN"
   ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-11T14:25Z"
+ "updated_at": "2026-12-11T14:34Z",
+ "first_push": "no push to any Site__Tool__Google__* repository yet; the first needs Dinis's yes in this session (his approval of add_repo with push access for that repository)"
 }

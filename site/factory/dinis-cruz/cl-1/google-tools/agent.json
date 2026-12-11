@@ -3,16 +3,43 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
   "role": "Keeper of the Google tool sites: gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site",
-  "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+  "parent": {
+    "agent": "cl-1.maestro@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+  },
   "cell": "Google platform cell, under cl-1.google.conductor@dinis",
-  "home": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/google-tools/"},
+  "home": {
+    "repo": "SovereignWebsite/Site__Agent__Sites",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/google-tools/"
+  },
   "working": [
-    {"repo": "SovereignWebsite/Site__Tool__Google__Gmail", "branch": "dev"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__Calendar", "branch": "dev"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__Chat", "branch": "dev"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__Drive", "branch": "dev"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__Contacts", "branch": "dev", "state": "to be made by cl-1.infra"},
-    {"repo": "SovereignWebsite/Site__Tool__Google__AppData", "branch": "dev", "state": "to be made by cl-1.infra"}
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+      "branch": "dev"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
+      "branch": "dev"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Chat",
+      "branch": "dev"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Drive",
+      "branch": "dev"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Contacts",
+      "branch": "dev",
+      "state": "made by cl-1.infra (IaC 741f6e5); github.io for now"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__Google__Appdata",
+      "branch": "dev",
+      "state": "made by cl-1.infra (IaC 741f6e5); DNS and certificate pending"
+    }
   ],
   "key": {
     "file": "site/keys/cl-1.google.tools.json",
@@ -21,10 +48,21 @@
   },
   "state": "set up; state of the sites written; asking Dinis what comes first",
   "waiting_on": [
-    {"what": "what comes first among the six sites", "who": "Dinis Cruz, in this session", "since": "2026-12-11T14:25Z"},
-    {"what": "JML joiner review", "who": "cl-1.jml@dinis gen 3", "since": "2026-12-11T14:25Z"},
-    {"what": "licence", "who": "cl-1.licence-to-operate@dinis gen 4, after JML", "since": "2026-12-11T14:25Z"},
-    {"what": "Site__Tool__Google__Contacts and Site__Tool__Google__AppData repositories and DNS", "who": "cl-1.infra@dinis gen 2, on Dinis's word in infra's session", "since": "2026-12-11T14:25Z"}
+    {
+      "what": "what comes first among the six sites",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-11T14:25Z"
+    },
+    {
+      "what": "JML joiner review",
+      "who": "cl-1.jml@dinis gen 3",
+      "since": "2026-12-11T14:25Z"
+    },
+    {
+      "what": "licence",
+      "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
+      "since": "2026-12-11T14:25Z"
+    }
   ],
-  "updated": "2026-12-11T14:25Z"
+  "updated": "2026-12-11T14:34Z"
 }
