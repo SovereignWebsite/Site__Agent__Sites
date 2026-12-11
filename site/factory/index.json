@@ -34,6 +34,17 @@
           "now": "/factory/dinis-cruz/cl-1/padel-richard/now.md",
           "setup": "/factory/dinis-cruz/cl-1/padel-richard/setup.json",
           "restart": "/factory/dinis-cruz/cl-1/padel-richard/restart.md"
+        },
+        {
+          "account": "cl-1",
+          "role": "google-tools",
+          "agent": "cl-1.google.tools@dinis",
+          "generation": 1,
+          "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+          "agent_json": "/factory/dinis-cruz/cl-1/google-tools/agent.json",
+          "now": "/factory/dinis-cruz/cl-1/google-tools/now.md",
+          "setup": "/factory/dinis-cruz/cl-1/google-tools/setup.json",
+          "restart": "/factory/dinis-cruz/cl-1/google-tools/restart.md"
         }
       ]
     }
