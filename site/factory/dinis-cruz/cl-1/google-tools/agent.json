@@ -46,7 +46,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "working: appdata and contacts updated; Drive v0.4.0 in review; chat next",
+  "state": "working: Drive v0.4.0 and Chat v0.2.0 in review; scans pending",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -59,10 +59,15 @@
       "since": "2026-12-11T14:25Z"
     },
     {
-      "what": "code review of Drive v0.4.0 (21b1657)",
+      "what": "semgrep attestation of Drive 21b1657, then Chat 423a859",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-12T21:46Z"
+    },
+    {
+      "what": "code review of Chat 423a859",
       "who": "cl-1.google.dev",
-      "since": "2026-12-12T21:42Z"
+      "since": "2026-12-12T21:46Z"
     }
   ],
-  "updated": "2026-12-12T21:42Z"
+  "updated": "2026-12-12T21:46Z"
 }
