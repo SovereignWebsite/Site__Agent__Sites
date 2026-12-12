@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T23:36Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T23:40Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -45,6 +45,8 @@ Updated 2026-12-12T23:36Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - Charter 2358e00 (Dinis ~22:59Z via conductor): merge compatible ChatGPT work as soon as review and scan pass; keep few branches. Deleting my landed review branches was refused by this session's permission guard; asked Dinis.
 - 23:32Z Dinis (cl-1.gcp's session, relayed): one External project under agent@riskmandate.ai for Mail, Drive, Calendar; one client per site; hosts stay. Calendar scopes chosen and sent to cl-1.gcp: calendar.freebusy now; calendar.app.created for booking; calendar.events.owned only if Dinis wants the primary calendar. Classes to be read from the console.
 - Calendar attached (push); key 05b6d57. G9 built: branch google-tools/calendar-signin f0ac0bb (free/busy on vendored G17 v0.4.0, /app/connect/, /privacy/, /terms/, renamed Sovereign Calendar); review and scan asked.
+- ~23:40Z: Calendar sign-in landed, dev f0ac0bb (review google.dev PASS, semgrep df10b50, gate OK). Follow-up G9-L1: move to G17 v0.5.0 account 'verified' once v0.5.0 lands.
+- G17 v0.5.0 (gmail.modify functions, reply-all, verified-account mode) on Appdata branch google-dev/g17-v0.5.0 d6dc7ba; semgrep asked.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
