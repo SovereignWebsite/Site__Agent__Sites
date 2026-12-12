@@ -46,7 +46,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Drive v0.4.0 and Chat v0.2.0 live with follow-ups; gmail next",
+  "state": "Gmail sign-in (G8) in review; Calendar (G9) next",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -57,7 +57,12 @@
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
       "since": "2026-12-11T14:25Z"
+    },
+    {
+      "what": "review and scan of Gmail a7a81c5",
+      "who": "cl-1.google.dev, cl-1.security.semgrep",
+      "since": "2026-12-12T22:06Z"
     }
   ],
-  "updated": "2026-12-12T22:03Z"
+  "updated": "2026-12-12T22:06Z"
 }
