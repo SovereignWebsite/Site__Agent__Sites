@@ -46,7 +46,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Gmail sign-in live; G25 fix in scan; Calendar (G9) next",
+  "state": "all my changes landed; keeper and lander for google.dev and ChatGPT work; Calendar (G9) next",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -57,12 +57,7 @@
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
       "since": "2026-12-11T14:25Z"
-    },
-    {
-      "what": "scan of Appdata 8d53834 (G25)",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-12T22:17Z"
     }
   ],
-  "updated": "2026-12-12T22:17Z"
+  "updated": "2026-12-12T22:32Z"
 }

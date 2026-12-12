@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T22:25Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T22:32Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -29,8 +29,8 @@ Updated 2026-12-12T22:25Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - ~22:04Z: follow-ups landed after review (cl-1.google.dev) and scan (Site__Platform__Semgrep e1077ba), gate OK: Chat dev 79208c9 (manifest and notes for v0.2.0, Chat tests moved, CH-1/G23 fixed: whole-manifest check); Drive dev 8ae3470 (chat-staging removed). Rule from review: a version's manifest goes in the same commit as the version.
 - G8 decided (conductor, relaying Dinis ~21:24Z: permission classes approved; Gmail, Calendar, Contacts, Chat scopes on RiskMandate Internal, riskmandate.ai only). Brief: AgileCell__Platform__Google docs/briefs/G8-G9-gmail-calendar-clients.md. Gmail attached (push); key e8fff9a. Gmail sign-in built: branch google-tools/gmail-signin a7a81c5 (session module, /app/connect/, /privacy/, /terms/, empty clientId, tests); in review and scan. Client needs Dinis's clicks in RiskMandate, guided by cl-1.gcp.
 - ~22:17Z: Gmail sign-in landed, dev fddb861 (review PASS incl. GM1-GM5; scan Site__Platform__Semgrep a97ccdd; gate OK). Next for Gmail: switch to G17 v0.2.0 createSession (and the G26 Gmail module) once attested; the client needs Dinis in RiskMandate with cl-1.gcp.
-- G25 (AD-2, appdata /test/ token client): rebased twice as Appdata dev moved (8f8de87 G17 v0.3.0, 30af990 google.dev key swap); now 378dafb, same test.js diff; review PASS (as 728fb26), scan of 378dafb asked; Appdata pushes on hold until it lands.
-- G17 v0.2.0 attested (Site__Platform__Semgrep 03fd0d4); v0.3.0 (Gmail module, G26) pending. Gmail switch waits for v0.3.0, with brief R1-R3 (R2: plain "reads the whole mailbox" line before gmail.readonly).
+- ~22:32Z: G25 landed, Appdata dev 378dafb (review google.dev gen 2, scan Site__Platform__Semgrep a533248, gate OK); hold lifted.
+- G17 v0.2.0 attested (Site__Platform__Semgrep 03fd0d4); v0.3.0 (Gmail module, G26) pending. Gmail switch to the library (G27, G28) is claimed by cl-1.google.dev gen 2 (AgileCell__Platform__Google twins/claims.md); I land it. ChatGPT (cg-1.google.conductor) claims Drive workflow and Gmail parity; I land after review and scan, as signed squashes.
 - cl-1.google.dev is now gen 2: session_018yvwtMNQdHpUoU6rdcdxXZ.
 - Open question to Dinis: what the "healthcare workflow" needs from Drive.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
