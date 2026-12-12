@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T23:54Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
+Updated 2026-12-12T23:56Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -49,6 +49,7 @@ Updated 2026-12-12T23:54Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-1
 - G17 v0.5.0 (gmail.modify functions, reply-all, verified-account mode) on Appdata branch google-dev/g17-v0.5.0 d6dc7ba; semgrep asked.
 - ~23:46Z: G17 v0.5.0 landed, Appdata dev d6dc7ba (semgrep 9ed85f9, gate OK). Calendar pages live (privacy, terms, connect).
 - ~23:54Z: G9-L1 landed, Calendar dev 76b80c7 (G17 v0.5.0, account 'verified'; review PASS, semgrep 659ec20, gate OK). Calendar site side of G9 complete; waits on Dinis's Calendar client.
+- ~00:05Z 13 Dec: found Appdata not deployed since 510bbf8: Signers refused 5c41775 and d6dc7ba (signed by me, Agent: cl-1.google.dev). My error applying patches. Asked cl-1.infra for infra overrides (org/signer-overrides.json) for both; no history rewrite. Lesson: a commit I sign carries my own Agent trailer, the author in Co-authored-by. Checked Calendar, Chat, Contacts: no other mismatch.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
