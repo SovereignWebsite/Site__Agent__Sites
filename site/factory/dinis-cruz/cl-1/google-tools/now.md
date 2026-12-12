@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T21:42Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T21:43Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -20,6 +20,7 @@ Updated 2026-12-12T21:42Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - Contacts: 48fb291, CNAME contacts.google.tool.sovereignweb.site and every page's links moved off github.io; checks pass.
 - Appdata: 1692308, test page at /test/ (from Site__Agent__GCP 3cb091b, plus share tags and a main landmark), home links the test and the API; client IDs empty until Dinis makes the clients.
 - Drive v0.4.0 (G19, memory-only tokens; the app now returns from Google to /app/browse/): branch google-tools/drive-v0.4.0, 21b1657; review asked of cl-1.google.dev; I land it on dev after its verdict.
+- 21:39Z and 21:41Z 12 Dec, from cl-1.google.conductor (the second relaying Dinis ~21:45Z, its session): before pushing a ChatGPT squash, run Site__Platform__Semgrep licence-to-push/gate.sh verify <attestation> <repo clone> <Semgrep site/keys> <squash commit> (8212c3a); push only if it passes; a new PR commit needs a fresh attestation. If a PR needs changes, push my own signed fixes onto the PR branch (fresh review and scan after each), then land one signed squash on dev.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
