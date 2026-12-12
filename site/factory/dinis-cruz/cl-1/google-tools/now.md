@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T22:51Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T23:01Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -37,6 +37,10 @@ Updated 2026-12-12T22:51Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - ~22:46Z: G28 fixes in; Appdata branch google-dev/g17-v0.4.0 now eb4c460 (my timing: <60 ms on ~1.9 MB hostile HTML); semgrep re-scan asked. Gmail half passed to cl-1.google.gmail.
 - Open question to Dinis: what the "healthcare workflow" needs from Drive.
 - ~22:50Z: Appdata PR #1 by cg-1.design (ChatGPT, design lab, 29ad90d): keeper check passed; review and scan asked. It reported a real defect, confirmed: /test/ step 5 deleted every listed file (up to 100) in client A's app data folder. Never run on a real account (client IDs blank). Fixed on google-tools/appdata-test-cleanup 1716a0c (delete only this run's create receipts; GIS on user action; tools/test-test-page.cjs). Asked that no client IDs go into /test/ until it lands. Landing order: G17 v0.4.0 eb4c460, cleanup fix, PR #1.
+- ~22:54Z: G17 v0.4.0 landed, Appdata dev bc7b2ff (signed squash of google.dev's patch, tree = eb4c460, semgrep aacda99; G28-3 info queued for its next release). Live.
+- ~22:57Z: charter 23442e8 (Dinis 22:56Z via conductor): keepers change ChatGPT PRs directly. Fixed AD-PR1-L1 on PR #1: head 60b50fa (signed), review PASS.
+- ~23:01Z: /test/ cleanup fix landed, Appdata dev 95efa4e (review PASS, semgrep PASS, gate OK). Client IDs may now go into /test/.
+- PR #1 waits on a scan of 60b50fa (semgrep's pass was for 29ad90d). Conductor session inactive at 23:02Z: successor link asked of cl-1.maestro.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open

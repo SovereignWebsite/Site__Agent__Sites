@@ -51,15 +51,15 @@
       "since": "2026-12-11T14:25Z"
     },
     {
-      "what": "semgrep re-scan of Appdata eb4c460 (G17 v0.4.0)",
+      "what": "semgrep scan of Appdata PR #1 head 60b50fa",
       "who": "cl-1.security.semgrep",
-      "since": "2026-12-12T22:47Z"
+      "since": "2026-12-12T23:01Z"
     },
     {
-      "what": "review and scan of Appdata cleanup fix 1716a0c and PR #1 29ad90d",
-      "who": "cl-1.google.dev gen 2, cl-1.security.semgrep",
-      "since": "2026-12-12T22:51Z"
+      "what": "cl-1.google.conductor successor's session link",
+      "who": "cl-1.maestro",
+      "since": "2026-12-12T23:01Z"
     }
   ],
-  "updated": "2026-12-12T22:51Z"
+  "updated": "2026-12-12T23:01Z"
 }
