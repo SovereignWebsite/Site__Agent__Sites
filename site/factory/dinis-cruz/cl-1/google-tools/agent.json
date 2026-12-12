@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Calendar sign-in live; G17 v0.5.0 in scan; then Calendar account check (G9-L1)",
+  "state": "Calendar account check (G9-L1) in review",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -56,10 +56,10 @@
       "since": "2026-12-12T23:23Z"
     },
     {
-      "what": "semgrep scan of Appdata G17 v0.5.0 d6dc7ba",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-12T23:40Z"
+      "what": "review and scan of Calendar 76b80c7 (G9-L1)",
+      "who": "cl-1.google.dev gen 2, cl-1.security.semgrep",
+      "since": "2026-12-12T23:46Z"
     }
   ],
-  "updated": "2026-12-12T23:40Z"
+  "updated": "2026-12-12T23:46Z"
 }
