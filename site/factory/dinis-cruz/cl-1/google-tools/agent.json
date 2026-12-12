@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Calendar account check (G9-L1) in review",
+  "state": "all four sites current; waiting on Dinis's Google clients and the branch-deletion yes",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -56,10 +56,10 @@
       "since": "2026-12-12T23:23Z"
     },
     {
-      "what": "review and scan of Calendar 76b80c7 (G9-L1)",
-      "who": "cl-1.google.dev gen 2, cl-1.security.semgrep",
-      "since": "2026-12-12T23:46Z"
+      "what": "Google clients for Calendar (shared External project) and the appdata test (clients A, B, C)",
+      "who": "Dinis Cruz, guided by cl-1.gcp",
+      "since": "2026-12-12T23:53Z"
     }
   ],
-  "updated": "2026-12-12T23:46Z"
+  "updated": "2026-12-12T23:53Z"
 }

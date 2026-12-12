@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T23:46Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T23:53Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -48,7 +48,7 @@ Updated 2026-12-12T23:46Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - ~23:40Z: Calendar sign-in landed, dev f0ac0bb (review google.dev PASS, semgrep df10b50, gate OK). Follow-up G9-L1: move to G17 v0.5.0 account 'verified' once v0.5.0 lands.
 - G17 v0.5.0 (gmail.modify functions, reply-all, verified-account mode) on Appdata branch google-dev/g17-v0.5.0 d6dc7ba; semgrep asked.
 - ~23:46Z: G17 v0.5.0 landed, Appdata dev d6dc7ba (semgrep 9ed85f9, gate OK). Calendar pages live (privacy, terms, connect).
-- G9-L1: Calendar on G17 v0.5.0 with account 'verified': branch google-tools/calendar-g17-v0.5.0 76b80c7; review and scan asked.
+- ~23:54Z: G9-L1 landed, Calendar dev 76b80c7 (G17 v0.5.0, account 'verified'; review PASS, semgrep 659ec20, gate OK). Calendar site side of G9 complete; waits on Dinis's Calendar client.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
