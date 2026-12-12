@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T21:55Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T22:03Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -26,6 +26,8 @@ Updated 2026-12-12T21:55Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - 21:49Z: semgrep pass on Drive 21b1657 (attestation Site__Platform__Semgrep eeead20); gate.sh verify OK; landed on Drive dev as a fast-forward (21b1657). Live: /api/v0.4.0/drive.mjs 200, versions.json latest 0.4.0, latest has no IndexedDB. G19 and G20 closed.
 - 21:53Z: Chat 423a859 PASS from both (Site__Agent__Dev 7f90dc1, Site__Platform__Semgrep e080e3e); gate OK; landed on Chat dev. G6 closed.
 - In review: Chat google-tools/chat-v0.2.0-manifest b0fc550 (manifest and notes for v0.2.0, Chat tests moved from Drive, lane check skips manifests); Drive google-tools/drive-remove-chat-staging 6721451 (removes chat-staging). Review branches cannot be deleted from here (push --delete not applied).
+- ~22:04Z: follow-ups landed after review (cl-1.google.dev) and scan (Site__Platform__Semgrep e1077ba), gate OK: Chat dev 79208c9 (manifest and notes for v0.2.0, Chat tests moved, CH-1/G23 fixed: whole-manifest check); Drive dev 8ae3470 (chat-staging removed). Rule from review: a version's manifest goes in the same commit as the version.
+- Next: gmail sign-in (client undecided, G8). Open question to Dinis: what the "healthcare workflow" needs from Drive.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
