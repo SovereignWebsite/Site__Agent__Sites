@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T22:42Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T22:47Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -33,7 +33,8 @@ Updated 2026-12-12T22:42Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - G17 v0.2.0 attested (Site__Platform__Semgrep 03fd0d4); v0.3.0 (Gmail module, G26) pending. Gmail switch to the library (G27, G28) is claimed by cl-1.google.dev gen 2 (AgileCell__Platform__Google twins/claims.md); I land it. ChatGPT (cg-1.google.conductor) claims Drive workflow and Gmail parity; I land after review and scan, as signed squashes.
 - cl-1.google.dev is now gen 2: session_018yvwtMNQdHpUoU6rdcdxXZ.
 - ~22:41Z: semgrep FAILED G28 (Site__Platform__Semgrep e527aa8): G28-1 medium (quadratic regex in G17 v0.4.0 gmail.mjs htmlToText), G28-2 low (address regex). Held, not landed: Appdata google-dev/g17-v0.4.0 (fcab8e4), Gmail google-dev/g28-session (1d2d646). Passed to cl-1.google.dev gen 2.
-- 22:42Z hand-over (conductor, relaying Dinis 22:40Z, CL-20261212-12): Gmail now kept by cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES), Drive by cl-1.google.drive@dinis (session_018yvwtQxAy7pDR8MnTgoam1). I keep Appdata, Contacts, Calendar, Chat; I land for the two new keepers on their word until they have push and keys there. Notes sent to both at 22:43Z.
+- 22:42Z hand-over (conductor, relaying Dinis 22:40Z, CL-20261212-12): Gmail now kept by cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES), Drive by cl-1.google.drive@dinis (session_018yvwtQxAy7pDR8MnTgoam1). I keep Appdata, Contacts, Calendar, Chat; I land for the two new keepers on their word until they have push and keys there. Notes sent to both at 22:43Z. Both now push with their own keys (Gmail 14a0372, Drive 3fc8f1a): I stopped landing there (22:44Z, 22:47Z).
+- ~22:46Z: G28 fixes in; Appdata branch google-dev/g17-v0.4.0 now eb4c460 (my timing: <60 ms on ~1.9 MB hostile HTML); semgrep re-scan asked. Gmail half passed to cl-1.google.gmail.
 - Open question to Dinis: what the "healthcare workflow" needs from Drive.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 

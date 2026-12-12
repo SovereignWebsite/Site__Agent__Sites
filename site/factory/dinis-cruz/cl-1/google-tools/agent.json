@@ -2,7 +2,7 @@
   "name": "cl-1.google.tools@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
-  "role": "Keeper of the Google tool sites appdata, contacts, calendar and chat .google.tool.sovereignweb.site (gmail and drive handed to cl-1.google.gmail and cl-1.google.drive, 12 Dec 2026); lands for those two until they can push",
+  "role": "Keeper of the Google tool sites appdata, contacts, calendar and chat .google.tool.sovereignweb.site (gmail and drive handed to cl-1.google.gmail and cl-1.google.drive, 12 Dec 2026)",
   "parent": {
     "agent": "cl-1.maestro@dinis (gen 2)",
     "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
@@ -15,19 +15,11 @@
   },
   "working": [
     {
-      "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
-      "branch": "dev"
-    },
-    {
       "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
       "branch": "dev"
     },
     {
       "repo": "SovereignWebsite/Site__Tool__Google__Chat",
-      "branch": "dev"
-    },
-    {
-      "repo": "SovereignWebsite/Site__Tool__Google__Drive",
       "branch": "dev"
     },
     {
@@ -57,7 +49,12 @@
       "what": "licence",
       "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
       "since": "2026-12-11T14:25Z"
+    },
+    {
+      "what": "semgrep re-scan of Appdata eb4c460 (G17 v0.4.0)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-12T22:47Z"
     }
   ],
-  "updated": "2026-12-12T22:42Z"
+  "updated": "2026-12-12T22:47Z"
 }

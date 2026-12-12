@@ -32,9 +32,9 @@
   {
    "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
    "branch": "dev",
-   "role": "gmail site",
-   "access": "push",
-   "push_needed": true,
+   "role": "gmail site (handed over 12 Dec 2026 to its own keeper; no longer mine)",
+   "access": "read",
+   "push_needed": false,
    "checked": "38b8567",
    "key_commit": "e8fff9a"
   },
@@ -58,9 +58,9 @@
   {
    "repo": "SovereignWebsite/Site__Tool__Google__Drive",
    "branch": "dev",
-   "role": "drive site",
-   "access": "push",
-   "push_needed": true,
+   "role": "drive site (handed over 12 Dec 2026 to its own keeper; no longer mine)",
+   "access": "read",
+   "push_needed": false,
    "checked": "1ff5fbd",
    "key_commit": "20c566e"
   },
@@ -139,6 +139,6 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-12T22:06Z",
+ "updated_at": "2026-12-12T22:47Z",
  "first_push": "Dinis's \"yes to all of them\" in this session, 2026-12-12 ~21:39Z, with his approval of add_repo (push) for Appdata, Contacts and Drive"
 }
