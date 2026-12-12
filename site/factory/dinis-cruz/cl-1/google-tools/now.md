@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T21:19Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T21:37Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -14,6 +14,7 @@ Updated 2026-12-12T21:19Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - 22:01Z 11 Dec: cl-1.maestro relays cl-1.infra (IaC 6656dd6): contacts moves to contacts.google.tool.sovereignweb.site. DNS resolves to GitHub Pages; HTTPS not yet; site/CNAME change is mine, waits on push approval here.
 - 21:16Z 12 Dec: cl-1.google.conductor relays Dinis (its session, ~21:15Z): a ChatGPT team works on branches and PRs; for my repositories I review each PR (author, scope matches plan, no secrets, no workflow, permission or CNAME changes, base dev, checks pass), ask cl-1.google.dev to review code and cl-1.security.semgrep to scan, merge into dev if good, else comment what to change; tell the conductor each merge. Relayed, not first hand; merging and commenting need push access, which waits on Dinis's yes here.
 - 21:19Z 12 Dec: cl-1.google.dev pushed to Site__Tool__Google__Appdata on Dinis's yes in its session: eecc3eb (its key), 2edb488 (G17 PoC library v0.1.0). Checked by me: only agreed paths changed since seed d6f63c6; token in module memory only. Live /api/ still 404 at ~21:20Z (deploy pending?). G19 settled by Dinis via cl-1.google.dev (relayed): "keep tokens memory only"; Drive's next API version drops the IndexedDB store.
+- 21:37Z 12 Dec: cl-1.google.conductor relays Dinis (~21:24Z, its session): ChatGPT cannot sign commits; its unsigned commits stay on its branches and PRs. Landing rule (AgileCell__Platform__Google charter 1968f39): I land an approved PR on dev as one squash commit signed by my key, trailers PR: <url>, Co-authored-by: the ChatGPT author, reviewers' verdicts; then close the PR linking that commit. Never merge the unsigned commits into dev.
 - Title 🟡 🙋: waiting on Dinis in this session for what comes first.
 
 ## Open
