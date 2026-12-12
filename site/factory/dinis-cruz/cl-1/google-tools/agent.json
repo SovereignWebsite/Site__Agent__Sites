@@ -46,7 +46,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Gmail sign-in (G8) in review; Calendar (G9) next",
+  "state": "Gmail sign-in live; G25 fix in scan; Calendar (G9) next",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -59,10 +59,10 @@
       "since": "2026-12-11T14:25Z"
     },
     {
-      "what": "review and scan of Gmail a7a81c5",
-      "who": "cl-1.google.dev, cl-1.security.semgrep",
-      "since": "2026-12-12T22:06Z"
+      "what": "scan of Appdata 8d53834 (G25)",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-12T22:17Z"
     }
   ],
-  "updated": "2026-12-12T22:06Z"
+  "updated": "2026-12-12T22:17Z"
 }

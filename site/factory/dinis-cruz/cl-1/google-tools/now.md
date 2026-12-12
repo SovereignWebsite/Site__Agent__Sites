@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T22:06Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T22:17Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -28,6 +28,8 @@ Updated 2026-12-12T22:06Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - In review: Chat google-tools/chat-v0.2.0-manifest b0fc550 (manifest and notes for v0.2.0, Chat tests moved from Drive, lane check skips manifests); Drive google-tools/drive-remove-chat-staging 6721451 (removes chat-staging). Review branches cannot be deleted from here (push --delete not applied).
 - ~22:04Z: follow-ups landed after review (cl-1.google.dev) and scan (Site__Platform__Semgrep e1077ba), gate OK: Chat dev 79208c9 (manifest and notes for v0.2.0, Chat tests moved, CH-1/G23 fixed: whole-manifest check); Drive dev 8ae3470 (chat-staging removed). Rule from review: a version's manifest goes in the same commit as the version.
 - G8 decided (conductor, relaying Dinis ~21:24Z: permission classes approved; Gmail, Calendar, Contacts, Chat scopes on RiskMandate Internal, riskmandate.ai only). Brief: AgileCell__Platform__Google docs/briefs/G8-G9-gmail-calendar-clients.md. Gmail attached (push); key e8fff9a. Gmail sign-in built: branch google-tools/gmail-signin a7a81c5 (session module, /app/connect/, /privacy/, /terms/, empty clientId, tests); in review and scan. Client needs Dinis's clicks in RiskMandate, guided by cl-1.gcp.
+- ~22:17Z: Gmail sign-in landed, dev fddb861 (review PASS incl. GM1-GM5; scan Site__Platform__Semgrep a97ccdd; gate OK). Next for Gmail: switch to G17 v0.2.0 createSession (and the G26 Gmail module) once attested; the client needs Dinis in RiskMandate with cl-1.gcp.
+- G25 (AD-2, appdata /test/ token client): branch google-tools/appdata-test-ad2 8d53834, review PASS; scan pending.
 - Open question to Dinis: what the "healthcare workflow" needs from Drive.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
