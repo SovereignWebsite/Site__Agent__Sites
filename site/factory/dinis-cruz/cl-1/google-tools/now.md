@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T21:37Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T21:42Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -15,7 +15,12 @@ Updated 2026-12-12T21:37Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - 21:16Z 12 Dec: cl-1.google.conductor relays Dinis (its session, ~21:15Z): a ChatGPT team works on branches and PRs; for my repositories I review each PR (author, scope matches plan, no secrets, no workflow, permission or CNAME changes, base dev, checks pass), ask cl-1.google.dev to review code and cl-1.security.semgrep to scan, merge into dev if good, else comment what to change; tell the conductor each merge. Relayed, not first hand; merging and commenting need push access, which waits on Dinis's yes here.
 - 21:19Z 12 Dec: cl-1.google.dev pushed to Site__Tool__Google__Appdata on Dinis's yes in its session: eecc3eb (its key), 2edb488 (G17 PoC library v0.1.0). Checked by me: only agreed paths changed since seed d6f63c6; token in module memory only. Live /api/ still 404 at ~21:20Z (deploy pending?). G19 settled by Dinis via cl-1.google.dev (relayed): "keep tokens memory only"; Drive's next API version drops the IndexedDB store.
 - 21:37Z 12 Dec: cl-1.google.conductor relays Dinis (~21:24Z, its session): ChatGPT cannot sign commits; its unsigned commits stay on its branches and PRs. Landing rule (AgileCell__Platform__Google charter 1968f39): I land an approved PR on dev as one squash commit signed by my key, trailers PR: <url>, Co-authored-by: the ChatGPT author, reviewers' verdicts; then close the PR linking that commit. Never merge the unsigned commits into dev.
-- Title 🟡 🙋: waiting on Dinis in this session for what comes first.
+- 21:39Z 12 Dec, Dinis in this session: "yes to all of them" (order appdata, chat, gmail; push to Appdata, Contacts and Drive; Drive v0.4.0). add_repo push approved for the three.
+- Keys published as first commits: Appdata 6201731, Contacts 164e90b, Drive 20c566e.
+- Contacts: 48fb291, CNAME contacts.google.tool.sovereignweb.site and every page's links moved off github.io; checks pass.
+- Appdata: 1692308, test page at /test/ (from Site__Agent__GCP 3cb091b, plus share tags and a main landmark), home links the test and the API; client IDs empty until Dinis makes the clients.
+- Drive v0.4.0 (G19, memory-only tokens; the app now returns from Google to /app/browse/): branch google-tools/drive-v0.4.0, 21b1657; review asked of cl-1.google.dev; I land it on dev after its verdict.
+- Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
 - Dinis: what comes first (suggested: appdata, then gmail sign-in, then chat).
