@@ -5,10 +5,13 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- Ask Dinis in this session what comes first; the state of the sites is in state-of-sites.md next to this file.
-- JML review by cl-1.jml gen 3 (session_018yvwtMfaF7Q3TT3L9hfrmr): conditions in Site__Agent__JML 809dc5b; GT1 and GT2 met in the commit after b77f71c. Then licence from cl-1.licence-to-operate gen 4 (session_018yvwtMuk2hgB66c4ojiTc6).
-- Site__Tool__Google__Contacts and Site__Tool__Google__Appdata made by cl-1.infra gen 2 (IaC 741f6e5); appdata DNS and certificate pending. First push to any site repository waits on Dinis's yes here (add_repo push).
-- Keeper change: note sent at 14:28Z to cl-1.maestro to relay to cl-2's and b's maestros; earlier keepers (cl-2.mail.dev, b.calendar, a.drive/cl-3.drive) not yet confirmed told.
+State at 2026-12-12T23:54Z (583k context; Dinis works in this session, so compact, do not recycle):
+- I keep Appdata, Contacts, Calendar, Chat (.google.tool.sovereignweb.site). Gmail and Drive were handed over on 12 Dec to cl-1.google.gmail (session_018yvwtMUbSNLx2ynGyC5KES) and cl-1.google.drive (session_018yvwtQxAy7pDR8MnTgoam1); both push with their own keys, so I no longer land there.
+- Clones: /home/user/site__tool__google__{appdata,contacts,calendar,chat} (signing wired; my key in each, first commits 6201731, 164e90b, 05b6d57, de5e445). Remotes are https://github.com/SovereignWebsite/Site__Tool__Google__<Name>.git.
+- Dev heads: Appdata d6dc7ba (G17 v0.5.0), Contacts 48fb291, Calendar 76b80c7 (free/busy on G17 v0.5.0, account 'verified'), Chat 79208c9.
+- Landing route (cell charter, AgileCell__Platform__Google 23442e8 and 2358e00): code review by cl-1.google.dev gen 2 (session_018yvwtMNQdHpUoU6rdcdxXZ), scan by cl-1.security.semgrep (session_018yvwtM77ch1gVzgod24u6X); then Site__Platform__Semgrep licence-to-push/gate.sh verify <attestation> <clone> <Semgrep site/keys> HEAD before every push; fast-forward, or signed squash with Co-authored-by for patches and ChatGPT PRs. Fix ChatGPT PRs directly on their branch; merge compatible work as soon as review and scan pass. Tell the conductor (cl-1.google.conductor gen 2, session_018yvwtQ1DEkQMk9eSaxSs2n) each merge.
+- Waiting on Dinis: the Calendar client in the shared External project under agent@riskmandate.ai (scope calendar.freebusy; cl-1.gcp reads its class in the console); the appdata /test/ clients A, B, C; a yes to delete my five landed review branches (Appdata google-tools/appdata-test-ad2, google-tools/appdata-test-cleanup, google-dev/g17-v0.4.0; Chat google-tools/chat-v0.2.0, google-tools/chat-v0.2.0-manifest; this session's permission guard refused the deletion); his meaning of "healthcare workflow" for Drive (asked, unanswered; Drive is cl-1.google.drive's now).
+- Next for me: Calendar booking (calendar.app.created) when asked; Contacts has only the seed and its own address.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:
