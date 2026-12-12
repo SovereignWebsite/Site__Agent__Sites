@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "G28 and G17 v0.4.0 held (semgrep fail); Calendar (G9) next",
+  "state": "Appdata, Contacts, Chat current; Calendar (G9) next",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -51,15 +51,10 @@
       "since": "2026-12-11T14:25Z"
     },
     {
-      "what": "semgrep scan of Appdata PR #1 head 60b50fa",
-      "who": "cl-1.security.semgrep",
-      "since": "2026-12-12T23:01Z"
-    },
-    {
-      "what": "cl-1.google.conductor successor's session link",
-      "who": "cl-1.maestro",
-      "since": "2026-12-12T23:01Z"
+      "what": "yes to delete landed review branches (Appdata 3, Chat 2)",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-12T23:23Z"
     }
   ],
-  "updated": "2026-12-12T23:01Z"
+  "updated": "2026-12-12T23:23Z"
 }

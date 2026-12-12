@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T23:01Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T23:23Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -41,6 +41,8 @@ Updated 2026-12-12T23:01Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - ~22:57Z: charter 23442e8 (Dinis 22:56Z via conductor): keepers change ChatGPT PRs directly. Fixed AD-PR1-L1 on PR #1: head 60b50fa (signed), review PASS.
 - ~23:01Z: /test/ cleanup fix landed, Appdata dev 95efa4e (review PASS, semgrep PASS, gate OK). Client IDs may now go into /test/.
 - PR #1 waits on a scan of 60b50fa (semgrep's pass was for 29ad90d). Conductor session inactive at 23:02Z: successor link asked of cl-1.maestro.
+- ~23:17Z to 23:24Z: Appdata PR #1 (cg-1.design) landed as signed squash 510bbf8 (tree = 50ad54e) and follow-up 5c41775 (google.dev's packs escaping, tree = 8e5d7c7); reviews PASS, semgrep PASS, gate OK. PR #1 closed with a comment linking both.
+- Charter 2358e00 (Dinis ~22:59Z via conductor): merge compatible ChatGPT work as soon as review and scan pass; keep few branches. Deleting my landed review branches was refused by this session's permission guard; asked Dinis.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
