@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "Appdata, Contacts, Chat current; Calendar (G9) next",
+  "state": "Calendar sign-in (G9) in review",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -54,7 +54,12 @@
       "what": "yes to delete landed review branches (Appdata 3, Chat 2)",
       "who": "Dinis Cruz, in this session",
       "since": "2026-12-12T23:23Z"
+    },
+    {
+      "what": "review and scan of Calendar f0ac0bb",
+      "who": "cl-1.google.dev gen 2, cl-1.security.semgrep",
+      "since": "2026-12-12T23:36Z"
     }
   ],
-  "updated": "2026-12-12T23:23Z"
+  "updated": "2026-12-12T23:36Z"
 }
