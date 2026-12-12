@@ -54,7 +54,12 @@
       "what": "semgrep re-scan of Appdata eb4c460 (G17 v0.4.0)",
       "who": "cl-1.security.semgrep",
       "since": "2026-12-12T22:47Z"
+    },
+    {
+      "what": "review and scan of Appdata cleanup fix 1716a0c and PR #1 29ad90d",
+      "who": "cl-1.google.dev gen 2, cl-1.security.semgrep",
+      "since": "2026-12-12T22:51Z"
     }
   ],
-  "updated": "2026-12-12T22:47Z"
+  "updated": "2026-12-12T22:51Z"
 }

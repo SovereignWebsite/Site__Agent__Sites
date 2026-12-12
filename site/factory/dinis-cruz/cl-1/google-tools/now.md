@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-12T22:47Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
+Updated 2026-12-12T22:51Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -36,6 +36,7 @@ Updated 2026-12-12T22:47Z Cost line: 142,335 used_tokens, 2.05 USD at 14:32Z (ge
 - 22:42Z hand-over (conductor, relaying Dinis 22:40Z, CL-20261212-12): Gmail now kept by cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES), Drive by cl-1.google.drive@dinis (session_018yvwtQxAy7pDR8MnTgoam1). I keep Appdata, Contacts, Calendar, Chat; I land for the two new keepers on their word until they have push and keys there. Notes sent to both at 22:43Z. Both now push with their own keys (Gmail 14a0372, Drive 3fc8f1a): I stopped landing there (22:44Z, 22:47Z).
 - ~22:46Z: G28 fixes in; Appdata branch google-dev/g17-v0.4.0 now eb4c460 (my timing: <60 ms on ~1.9 MB hostile HTML); semgrep re-scan asked. Gmail half passed to cl-1.google.gmail.
 - Open question to Dinis: what the "healthcare workflow" needs from Drive.
+- ~22:50Z: Appdata PR #1 by cg-1.design (ChatGPT, design lab, 29ad90d): keeper check passed; review and scan asked. It reported a real defect, confirmed: /test/ step 5 deleted every listed file (up to 100) in client A's app data folder. Never run on a real account (client IDs blank). Fixed on google-tools/appdata-test-cleanup 1716a0c (delete only this run's create receipts; GIS on user action; tools/test-test-page.cjs). Asked that no client IDs go into /test/ until it lands. Landing order: G17 v0.4.0 eb4c460, cleanup fix, PR #1.
 - Title 🟢 ▶️: waiting on Dinis in this session for what comes first.
 
 ## Open
