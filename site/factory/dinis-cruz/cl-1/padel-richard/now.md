@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 19:05 UTC, 13 December 2026.
+Updated 19:12 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -32,6 +32,10 @@ Updated 19:05 UTC, 13 December 2026.
 - Visual CV live: /cv/ and /es/cv/ answer 200 (Pages for 8e37e3f succeeded).
 - Dinis confirmed AI-animated shots of Richard are covered: "Yes, we already did that on his last video." Recorded in Richard's docs/keeper/consent.md (e29daae), with the note that reel v0.11 itself had none. Parent's hold lifted.
 - Studied for the new video, at Dinis's ask: Richard reel v0.11 (Site__Sport__Padel, three.js monogram, WebGL portals, Higgsfield plate) and Marcelo's trailer (SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani: v3.8, WebGL transitions lab, Higgsfield logo plates, title cards, supercut). Brief with both sent to my parent, which makes the video.
+
+## Video moves to cl-2, 13 December 2026, about 19:10Z
+- Dinis: put all the briefs in Markdown on GitHub so he can pick them up from the account with Higgsfield (cl-2), and ask cl-1.maestro to write a brief for cl-2's maestro (cl-2 online later today).
+- Brief: briefs/2026-12-13__richard-video-2.md (index briefs/README.md). Asked cl-1.maestro; told my parent.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.

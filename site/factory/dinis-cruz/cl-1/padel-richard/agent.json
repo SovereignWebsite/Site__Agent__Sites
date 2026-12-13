@@ -27,7 +27,7 @@
       "Site__Sport__Padel__Richard": "f3545f4"
     }
   },
-  "state": "Visual CV live; AI-animation consent recorded (e29daae); new video with the parent, briefed from the last reel and Marcelo's trailer",
+  "state": "Visual CV live; video 2 brief in briefs/ for cl-2 (Higgsfield, ElevenLabs), via cl-1.maestro",
   "waiting_on": [
     {
       "what": "cl-8.maestro hands keeping of Richard's site to me and confirms the cl-8 keeper (cl-8.padel.richard-keeper gen 6) has stopped writing dev",
@@ -43,7 +43,12 @@
       "what": "licence",
       "who": "cl-1.licence-to-operate, after cl-1.jml's joiner review",
       "since": "2026-12-10T18:45Z"
+    },
+    {
+      "what": "cl-1.maestro writes a brief for cl-2's maestro from briefs/2026-12-13__richard-video-2.md",
+      "who": "cl-1.maestro",
+      "since": "2026-12-13T19:12Z"
     }
   ],
-  "updated": "2026-12-13T19:05Z"
+  "updated": "2026-12-13T19:12Z"
 }
