@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 18:35 UTC, 13 December 2026.
+Updated 18:45 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -22,6 +22,11 @@ Updated 18:35 UTC, 13 December 2026.
 - Dinis: "Can you also start a project to create a better and more professional and visual version of this CV?"
 - Draft on Site__Sport__Padel__Richard branch work/cl-1.site.padel-richard.cv (7984862), not on dev, not live: tools/cv/cv.py writes /cv/ (en) and /es/cv/ (noindex), phone layout plus two A4 pages; tools/cv/pdf.js prints richard-brooks-cv-2026-en.pdf and -es.pdf. Navy and cream, RB wordmark, his photos, self-hosted OFL fonts. check.sh green on the branch. PDFs shown to Dinis.
 - Waiting on Dinis: his yes to the exact version (then merge to dev and link it from The Pro), and the four CV differences.
+
+## Visual CV live; video brief, 13 December 2026 (Dinis in this session)
+- Dinis: "you can include the details because that was part of the original CV, which is also public" and "Also put these on the site". Done: Site__Sport__Padel__Richard 8e37e3f (dev): /cv/ and /es/cv/ indexable, linked first in The Pro's CV section in every language; check.sh green; Signers passed; Pages deploying.
+- Video, Dinis: use paid tools, Higgsfield transitions between photos, ElevenLabs, in the style of the earlier reel. Relayed word for word to my parent (it makes the video). My session has no Higgsfield or ElevenLabs tools.
+- Consent: an AI-animated shot of Richard is still recorded as not covered (docs/keeper/consent.md). Asked Dinis to confirm Richard's consent covers Higgsfield animation of his photos; parent asked to hold any animated shot until then.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
