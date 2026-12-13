@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-13T01:36Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
+Updated 2026-12-13T19:11Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -57,3 +57,4 @@ Updated 2026-12-13T01:36Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-1
 - Dinis: what comes first (suggested: appdata, then gmail sign-in, then chat).
 - Licence (cl-1.licence-to-operate gen 4), after JML.
 - Keeper change told to cl-2's and b's maestros through cl-1.maestro (sent 14:28Z).
+- 13 Dec to 2026-12-13T19:11Z: Appdata PR #2 landed (ba7eccf, whole-tree scan a4160a8 PASS), closed on GitHub. google.dev gen 4 key swapped in Appdata (cb4c10f, from Site__Agent__Dev 68f670e; Signers and Pages passed). Safari brief (AgileCell__Platform__Google cf41f50): Calendar /app/connect/ and Appdata /test/ affected (await before the token request); fix when G17 v0.8.0 lands: GIS at page load on those two pages only (conductor gen 5's limit), signIn/grant directly in the tap, "Continue with Google" retry, privacy notes say Google learns of the visit at page open; iPhone/iPad test for Dinis. Conductor is gen 5 (session_018yvwtPeU4b5vYGzpfPYfte); google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ).
