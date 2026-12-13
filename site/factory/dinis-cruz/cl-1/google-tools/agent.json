@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "all four sites current; waiting on Dinis's Google clients and the branch-deletion yes",
+  "state": "Appdata v0.7.0 and Calendar client live; Appdata PR #2 in scan",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -56,10 +56,15 @@
       "since": "2026-12-12T23:23Z"
     },
     {
-      "what": "Google clients for Calendar (shared External project) and the appdata test (clients A, B, C)",
-      "who": "Dinis Cruz, guided by cl-1.gcp",
-      "since": "2026-12-12T23:53Z"
+      "what": "semgrep scan of Appdata PR #2 6d39e29",
+      "who": "cl-1.security.semgrep",
+      "since": "2026-12-13T01:36Z"
+    },
+    {
+      "what": "testers on sovereign-apps; appdata /test/ clients A, B, C",
+      "who": "Dinis Cruz",
+      "since": "2026-12-13T01:36Z"
     }
   ],
-  "updated": "2026-12-12T23:53Z"
+  "updated": "2026-12-13T01:36Z"
 }
