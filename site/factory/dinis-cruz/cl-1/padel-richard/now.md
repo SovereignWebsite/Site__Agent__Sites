@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 18:45 UTC, 13 December 2026.
+Updated 19:05 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -27,6 +27,11 @@ Updated 18:45 UTC, 13 December 2026.
 - Dinis: "you can include the details because that was part of the original CV, which is also public" and "Also put these on the site". Done: Site__Sport__Padel__Richard 8e37e3f (dev): /cv/ and /es/cv/ indexable, linked first in The Pro's CV section in every language; check.sh green; Signers passed; Pages deploying.
 - Video, Dinis: use paid tools, Higgsfield transitions between photos, ElevenLabs, in the style of the earlier reel. Relayed word for word to my parent (it makes the video). My session has no Higgsfield or ElevenLabs tools.
 - Consent: an AI-animated shot of Richard is still recorded as not covered (docs/keeper/consent.md). Asked Dinis to confirm Richard's consent covers Higgsfield animation of his photos; parent asked to hold any animated shot until then.
+
+## Consent and video brief, 13 December 2026, about 19:00Z
+- Visual CV live: /cv/ and /es/cv/ answer 200 (Pages for 8e37e3f succeeded).
+- Dinis confirmed AI-animated shots of Richard are covered: "Yes, we already did that on his last video." Recorded in Richard's docs/keeper/consent.md (e29daae), with the note that reel v0.11 itself had none. Parent's hold lifted.
+- Studied for the new video, at Dinis's ask: Richard reel v0.11 (Site__Sport__Padel, three.js monogram, WebGL portals, Higgsfield plate) and Marcelo's trailer (SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani: v3.8, WebGL transitions lab, Higgsfield logo plates, title cards, supercut). Brief with both sent to my parent, which makes the video.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
