@@ -35,7 +35,7 @@ Updated 19:12 UTC, 13 December 2026.
 
 ## Video moves to cl-2, 13 December 2026, about 19:10Z
 - Dinis: put all the briefs in Markdown on GitHub so he can pick them up from the account with Higgsfield (cl-2), and ask cl-1.maestro to write a brief for cl-2's maestro (cl-2 online later today).
-- Brief: briefs/2026-12-13__richard-video-2.md (index briefs/README.md). Asked cl-1.maestro; told my parent.
+- Brief: briefs/2026-12-13__richard-video-2.md (index briefs/README.md). Told my parent. cl-1.maestro wrote the brief for cl-2.maestro at 19:11Z: Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-13__to-cl-2-maestro__richard-video-2-higgsfield-brief.md (65e0830); cl-2 reads it when it comes online. Delivery comes back to me for Dinis's yes.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
