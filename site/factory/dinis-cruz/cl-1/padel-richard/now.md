@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 18:25 UTC, 13 December 2026.
+Updated 18:35 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -17,6 +17,11 @@ Updated 18:25 UTC, 13 December 2026.
 - Dinis gave Richard's two CVs (English, Spanish): "Ok here are the latest docs I received from Richard, can you put them on the site?" Done on his word: Site__Sport__Padel__Richard 283c2dd, a CV section on The Pro in every language with both PDFs; check.sh green. Keeping is still unsettled with cl-8; Dinis's instruction here is the basis, and my parent knows.
 - He asked how to make a big update from them: plan-cv-update.md in this area, shown to him.
 - He asked that the production studio make a new video from these and the photos: sent to my parent (a production), 18:25Z.
+
+## Visual CV project, 13 December 2026 (Dinis in this session)
+- Dinis: "Can you also start a project to create a better and more professional and visual version of this CV?"
+- Draft on Site__Sport__Padel__Richard branch work/cl-1.site.padel-richard.cv (7984862), not on dev, not live: tools/cv/cv.py writes /cv/ (en) and /es/cv/ (noindex), phone layout plus two A4 pages; tools/cv/pdf.js prints richard-brooks-cv-2026-en.pdf and -es.pdf. Navy and cream, RB wordmark, his photos, self-hosted OFL fonts. check.sh green on the branch. PDFs shown to Dinis.
+- Waiting on Dinis: his yes to the exact version (then merge to dev and link it from The Pro), and the four CV differences.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
