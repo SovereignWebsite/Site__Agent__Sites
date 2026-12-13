@@ -40,6 +40,7 @@ Updated 23:05 UTC, 13 December 2026.
 ## CV Studio by ChatGPT, 13 December 2026, about 22:50Z (Dinis in this session)
 - Dinis gave two zips (CV Studio v0.2: deliverables and source): "Can you also review these materials created by ChatGPT and put them online". Reviewed and put on Site__Sport__Padel__Richard dev at 9a4cee5: /cv/studio/ (five A4 editions, the set, previews), /cv/studio/live/ (interactive, self-contained, no outside requests, no errors), source in tools/cv-studio/. Linked from The Pro's CV section and /cv/. check.sh green. AI illustrations labelled on the page.
 - Review points from ChatGPT's own Editorial-notes.md (its sources, not checked by me), for Dinis and Richard: Paszek's 2008 high was 37, year-end 73 (the CV says 36; my visual CV uses the CV's 54 to 36); the CV's ITF Seniors 35+ best of 111 differs from an ITF Masters high of 91 (2020); the 2023 UK captaincy is not confirmed publicly (the LTA lists him in the men's 40+ team at the 2023 FIP Senior Europeans); the ITF spells Tony Holzinger with a y. The five editions use first-person copy, which Richard should approve.
+- Dinis's decision (this session, about 23:10Z): "Keep to cvs own wording". The visual CV and site keep Richard's CV figures (Paszek 54 to 36, Seniors 111, the 2023 captaincy, Holzinger as "Toni"); no change from ChatGPT's notes.
 - Video 2: no cut yet; cl-2 has not answered the brief (Site__Agent__Maestro 65e0830) as of 23:00Z.
 
 ## Open, and on whom
