@@ -27,13 +27,8 @@
       "Site__Sport__Padel__Richard": "f3545f4"
     }
   },
-  "state": "CV Studio online (9a4cee5); visual CV live; video 2 waiting on cl-2",
+  "state": "Keeper of Richard's site (Dinis, 13 Dec 23:25Z); CV pages live; video 2 waiting on cl-2",
   "waiting_on": [
-    {
-      "what": "cl-8.maestro hands keeping of Richard's site to me and confirms the cl-8 keeper (cl-8.padel.richard-keeper gen 6) has stopped writing dev",
-      "who": "cl-8.maestro, through cl-1.maestro and my parent",
-      "since": "2026-12-10T18:45Z"
-    },
     {
       "what": "media vault 5yxjm2l6 write key sealed to my published key",
       "who": "cl-8.maestro (holder)",
@@ -50,5 +45,5 @@
       "since": "2026-12-13T19:11Z"
     }
   ],
-  "updated": "2026-12-13T23:10Z"
+  "updated": "2026-12-13T23:40Z"
 }

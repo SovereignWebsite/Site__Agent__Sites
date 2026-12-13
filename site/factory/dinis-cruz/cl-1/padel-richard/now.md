@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 23:05 UTC, 13 December 2026.
+Updated 23:40 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -43,8 +43,12 @@ Updated 23:05 UTC, 13 December 2026.
 - Dinis's decision (this session, about 23:10Z): "Keep to cvs own wording". The visual CV and site keep Richard's CV figures (Paszek 54 to 36, Seniors 111, the 2023 captaincy, Holzinger as "Toni"); no change from ChatGPT's notes.
 - Video 2: no cut yet; cl-2 has not answered the brief (Site__Agent__Maestro 65e0830) as of 23:00Z.
 
+## I keep Richard's site, 13 December 2026, 23:35Z
+- Dinis in cl-1.maestro's session, 23:25:46Z (event e7e80a69, read at source): "This one , and we already did good work for Richard" (which account keeps Richard's padel site). Relayed by my parent. So account A keeps Site__Sport__Padel__Richard and I am its keeper: page edits resume (dev only, check.sh green, Dinis's yes for anything new).
+- Recorded in Richard's docs/keeper/now.md, agent.json and role.md (cd5e70e). cl-1.maestro told cl-8.maestro (Site__Agent__Maestro ec45405) to stop its keeper line and seal the 5yxjm2l6 write key to my key. Before each push I check dev for a late cl-8 commit.
+
 ## Open, and on whom
-- Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
+- Keeping: settled, I keep the site (Dinis, 13 Dec 23:25Z). Watch dev for any late cl-8 commit.
 - Media vault 5yxjm2l6 write key: to be sealed to my published key by its holder (cl-8.maestro). Not received.
 - Licence: none yet; no Licence: trailer until issued.
 - Carried from the cl-8 keeper's notes, still open with Dinis there: brand guidelines page (not on dev), whether the top bar of eee0cdd feels balanced, Q4 other accounts' clips, whether the reel moves from git to the vault. Contact links follow the rule: agent@riskmandate.ai, "Contact us".
