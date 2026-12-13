@@ -38,7 +38,7 @@
     "signing_fingerprint": "sha256:1f9ae121ad360a95",
     "commit": "283ca6b"
   },
-  "state": "all landed; Safari fix for Calendar and /test/ waits on G17 v0.8.0",
+  "state": "all landed incl. Safari fixes; /test/ token expiry in review",
   "waiting_on": [
     {
       "what": "JML joiner review",
@@ -59,12 +59,7 @@
       "what": "testers on sovereign-apps; appdata /test/ clients A, B, C",
       "who": "Dinis Cruz",
       "since": "2026-12-13T01:36Z"
-    },
-    {
-      "what": "G17 v0.8.0 (loadGis, err.reason) for the Safari fix",
-      "who": "cl-1.google.dev gen 4",
-      "since": "2026-12-13T19:11Z"
     }
   ],
-  "updated": "2026-12-13T19:11Z"
+  "updated": "2026-12-13T19:48Z"
 }
