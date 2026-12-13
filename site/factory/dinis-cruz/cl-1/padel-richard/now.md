@@ -1,6 +1,6 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 18:10 UTC, 13 December 2026.
+Updated 18:25 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
@@ -12,6 +12,11 @@ Updated 18:10 UTC, 13 December 2026.
 - Richard's repository: the cl-8 keeper gen 6 wrote "Hand-over to gen 7" (8a30897, 19:20Z 10 Dec) to its own cl-8 successor, not to me. It notes f3545f4 (my key) as "unknown to the maestro, asked of cl-1.maestro. Do not touch or revert it". No gen 7 key is on dev yet. So cl-8 has not handed keeping to cl-1; I still edit no page. Told my parent.
 - Also new there since 10 Dec: researcher merge 914240c, keeper notes 5411dd6 and 2ceb349, infra key 9e5bf5a, compaction hook 752ede4, IaC seed 8f03091. Live site unchanged (v0.1.73, eee0cdd).
 - The contact rule is on HOLD in cl-8 (Site__Agent__Decisions f0341a9: scope open with Dinis).
+
+## Richard's CVs, 13 December 2026 (Dinis in this session)
+- Dinis gave Richard's two CVs (English, Spanish): "Ok here are the latest docs I received from Richard, can you put them on the site?" Done on his word: Site__Sport__Padel__Richard 283c2dd, a CV section on The Pro in every language with both PDFs; check.sh green. Keeping is still unsettled with cl-8; Dinis's instruction here is the basis, and my parent knows.
+- He asked how to make a big update from them: plan-cv-update.md in this area, shown to him.
+- He asked that the production studio make a new video from these and the photos: sent to my parent (a production), 18:25Z.
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
