@@ -1,11 +1,17 @@
 # Now: cl-1.site.padel-richard@dinis (gen 1)
 
-Updated 18:45 UTC, 10 December 2026.
+Updated 18:10 UTC, 13 December 2026.
 
 ## State
 - Set up. Key published in both repositories: Site__Agent__Sites ab19d1e, Site__Sport__Padel__Richard f3545f4 (key file alone, signed; signing sha256:2e59f4af364aa358, key sha256:fc4e3d959b20ae45).
 - Started by cl-1.productions.padel-plays@dinis gen 2 (session_018yvwtLRCX5ckSF3v5L8xBr) on Dinis's word in its session about 18:41 UTC: "yes, start the Richard agent".
 - Read: this repository's CLAUDE.md and START.md; Richard's CLAUDE.md, docs/keeper/ (now, restart, role, brief, consent, media) and docs/agents/cl-8.richard.padel/; Site__Agent__Maestro CLAUDE.md; Site__Agent__JML .agent-setup.md.
+
+## Sync, 13 December 2026, about 18:08 UTC (Dinis asked in this session)
+- Both clones fast-forwarded to dev: Site__Agent__Sites 67e48a3, Site__Sport__Padel__Richard 8f03091. Nothing of mine was unpushed.
+- Richard's repository: the cl-8 keeper gen 6 wrote "Hand-over to gen 7" (8a30897, 19:20Z 10 Dec) to its own cl-8 successor, not to me. It notes f3545f4 (my key) as "unknown to the maestro, asked of cl-1.maestro. Do not touch or revert it". No gen 7 key is on dev yet. So cl-8 has not handed keeping to cl-1; I still edit no page. Told my parent.
+- Also new there since 10 Dec: researcher merge 914240c, keeper notes 5411dd6 and 2ceb349, infra key 9e5bf5a, compaction hook 752ede4, IaC seed 8f03091. Live site unchanged (v0.1.73, eee0cdd).
+- The contact rule is on HOLD in cl-8 (Site__Agent__Decisions f0341a9: scope open with Dinis).
 
 ## Open, and on whom
 - Hand-over of keeping: cl-8.maestro, asked through cl-1.maestro. Until cl-8 confirms, I edit no page of Richard's site: the cl-8 keeper (cl-8.padel.richard-keeper gen 6, last commit 18bf3f1, 5 Dec) may still be live. Read-only study meanwhile.
@@ -14,4 +20,4 @@ Updated 18:45 UTC, 10 December 2026.
 - Carried from the cl-8 keeper's notes, still open with Dinis there: brand guidelines page (not on dev), whether the top bar of eee0cdd feels balanced, Q4 other accounts' clips, whether the reel moves from git to the vault. Contact links follow the rule: agent@riskmandate.ai, "Contact us".
 
 ## Cost
-Opus in this session; no paid tools, no paid runs, no SG/Send spend. Context about 90k at 18:45Z.
+Opus in this session; no paid tools, no paid runs, no SG/Send spend. Context about 120k at 18:10Z, 13 Dec.
