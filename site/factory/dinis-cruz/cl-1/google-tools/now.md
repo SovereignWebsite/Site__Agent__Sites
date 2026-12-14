@@ -4,6 +4,7 @@ Updated 2026-12-14T00:41Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-1
 
 - 2026-12-14T00:42Z: compaction (about 783k before; threshold 784k). Area reloaded; nothing pending from Dinis beyond the waits in restart.md.
 - 2026-12-14T01:58Z: G17 v0.10.0 (persist 'device', sealed token in localStorage, never past its hour) from cl-1.google.dev gen 5 (Site__Agent__Dev 761631e). Basis read at source: Dinis 01:43:05Z in cl-1.health.template's session, "Keep it in local storage, I think." Re-signed as b9ef2d7 on branch google-dev/g17-v0.10.0; check.sh passes; Semgrep asked to attest; then gate verify and fast-forward dev.
+- 2026-12-14T02:42Z: G17 v0.10.0 landed: Appdata dev b9ef2d7 (fast-forward from 15ef607), Semgrep attestation Site__Platform__Semgrep dee1cb6, gate verify OK, Signers and Pages passed. Told google.dev (to tell the health cell), Semgrep, conductor.
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
 - State of the six sites: [state-of-sites.md](state-of-sites.md) (as at 14:24Z). Four serve (gmail, calendar, chat, drive), all demo or seed only, none signed in to real Google.
