@@ -1,6 +1,6 @@
 # cl-1.google.tools@dinis (gen 1): now
 
-Updated 2026-12-13T23:52Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
+Updated 2026-12-14T00:41Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
 
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
@@ -60,3 +60,4 @@ Updated 2026-12-13T23:52Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-1
 - 13 Dec to 2026-12-13T19:11Z: Appdata PR #2 landed (ba7eccf, whole-tree scan a4160a8 PASS), closed on GitHub. google.dev gen 4 key swapped in Appdata (cb4c10f, from Site__Agent__Dev 68f670e; Signers and Pages passed). Safari brief (AgileCell__Platform__Google cf41f50): Calendar /app/connect/ and Appdata /test/ affected (await before the token request); fix when G17 v0.8.0 lands: GIS at page load on those two pages only (conductor gen 5's limit), signIn/grant directly in the tap, "Continue with Google" retry, privacy notes say Google learns of the visit at page open; iPhone/iPad test for Dinis. Conductor is gen 5 (session_018yvwtPeU4b5vYGzpfPYfte); google.dev gen 4 (session_018yvwtP8WGUs4gEnt42WgGQ).
 - to 2026-12-13T19:48Z: G17 v0.8.0 landed (Appdata ab6105c, semgrep ac7dec8). Safari fixes landed: Calendar dev 56fb834 (v0.8.0, GIS at Connect page load, token in the tap, Continue with Google, privacy text) and Appdata dev 5c8ae5b (/test/); review PASS, semgrep 9695905. Follow-up /test/ token expiry b409dec in review. iPhone/iPad test for Dinis.
 - to 2026-12-13T23:52Z: /test/ token expiry and in-tap step 5 landed (Appdata 7986d44). G17 v0.9.0 landed (Appdata 2113e24): opt-in persist 'tab' on Dinis's 23:25:46Z yes (cl-1.maestro's session, relayed); keeper review PASS after docs fix; semgrep PASS. Calendar does not use persist. google.dev gen 4 key in Appdata (cb4c10f).
+- 2026-12-14T00:41Z: google.dev gen 5 key swapped in Appdata (15ef607, from Site__Agent__Dev 0adae39; Signers and Pages passed). google.dev is now gen 5 (session_018yvwtQF3CTAj9iBRVhuHKG).
