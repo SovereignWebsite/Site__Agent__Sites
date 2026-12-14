@@ -2,6 +2,7 @@
 
 Updated 2026-12-14T00:41Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-12T23:54Z (get_session).
 
+- 2026-12-14T00:42Z: compaction (about 783k before; threshold 784k). Area reloaded; nothing pending from Dinis beyond the waits in restart.md.
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
 - State of the six sites: [state-of-sites.md](state-of-sites.md) (as at 14:24Z). Four serve (gmail, calendar, chat, drive), all demo or seed only, none signed in to real Google.
