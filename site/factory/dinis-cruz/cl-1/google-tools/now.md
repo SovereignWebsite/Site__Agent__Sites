@@ -8,6 +8,7 @@ Updated 2026-12-14T00:41Z Cost line: 583,059 used_tokens, 46.35 USD at 2026-12-1
 - 2026-12-14T07:58Z: google.dev gen 6 key swapped in Appdata (2f432f7, from Site__Agent__Dev 920b906, signed by gen 5's key; file sha256 218e3d27...; Signers and Pages passed). google.dev is now gen 6 (session_018yvwtPKKdefAQhpEQAwnMK).
 - 2026-12-14T13:05Z: G17 v0.11.0 (HC72-1 drop only own entry; resume({ signal }); loadGis waits on existing tag) from google.dev gen 6 (Site__Agent__Dev afc11f0). Re-signed as c53a50e on branch google-dev/g17-v0.11.0; 111/111 tests, check.sh pass; Semgrep asked to attest. Review note sent: signOut() without token or resume leaves a kept device entry.
 - 2026-12-14T13:33Z: G17 v0.11.0 landed: Appdata dev 9a022cd (c53a50e + review fix 9a022cd: signOut before resume clears), Semgrep aa75809 (AD11-1 info only), gate OK, Signers and Pages passed. Told google.dev gen 6 and conductor.
+- 2026-12-15T01:55Z: google.dev gen 7 key swapped in Appdata (06e6a4f, from Site__Agent__Dev e65b681, signed by gen 6's key; file sha256 2fedd781...; Signers and Pages passed). google.dev is now gen 7 (session_018yvwtQhLym2hqkHvsxY22n).
 - Key published: site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95 (283ca6b).
 - Area set up from cl-1.jml's templates (b77f71c); start prompt filed verbatim (start-prompt.md).
 - State of the six sites: [state-of-sites.md](state-of-sites.md) (as at 14:24Z). Four serve (gmail, calendar, chat, drive), all demo or seed only, none signed in to real Google.
