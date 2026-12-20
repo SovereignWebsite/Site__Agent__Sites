@@ -4,34 +4,117 @@
  "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
  "generation": 1,
  "account": "cl-1 (account A)",
- "parent": {"agent": "cl-1.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"},
+ "parent": {
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+ },
  "started_at": "2026-12-20T22:41:11Z",
  "basis": {
   "words": "Yes, start CL1 send dev and CL1 sell website on this account.",
   "where": "cl-1.send.conductor gen 1's session, session_018yvwtN5qVuGEcxh5KuyA1R",
-  "when": "2026-12-20 ~22:40 UTC",
-  "seen": "relayed by cl-1.send.conductor in the start prompt, not read at source by me"
+  "when": "2026-12-20T22:39:57Z",
+  "event": "2ac5f507-d3fb-8f25-a8a7-d678ada33779",
+  "seen": "relayed by cl-1.send.conductor in the start prompt (not read first hand); time and event id as read at source by cl-1.jml gen 9 (Site__Agent__JML 77544fb, 3d398fe)"
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/send.website/start-prompt.md (copy of Site__Agent__Conductor dev site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.website-gen1.md, 6217a15b)",
  "lane": "the Send website, offering and functionality as visitors see them; claims traced to code or reality files",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "role_file": "role.md next to this file",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/send.website/", "access": "push"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Sites",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/send.website/",
+  "access": "push",
+  "push_works": "9ca2725"
+ },
  "working_repositories": [
-  {"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "branch": "dev", "role": "cell", "access": "push, to be attached", "push_needed": true},
-  {"repo": "SGit-AI/SGit-AI__Website__Send", "branch": "dev", "role": "workplace send.sgit.ai", "access": "read", "push_needed": false},
-  {"repo": "SovereignWebsite/Issues__Send", "role": "issues", "access": "comment on handed issues"}
+  {
+   "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "branch": "dev",
+   "role": "the Send cell: prototypes, membership",
+   "access": "push",
+   "push_needed": true,
+   "checked": "ffadc08",
+   "key_commit": "a1bde76",
+   "member_commit": "977600f",
+   "basis": "add_repo push on Dinis's yes in cl-1.send.conductor's session (event 2ac5f507, 2026-12-20T22:39:57Z) and cl-1.send.conductor's instruction (22:43Z)"
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Send",
+   "branch": "dev",
+   "role": "workplace send.sgit.ai, read only until SEND-R1 (Issues__Send#11) is answered",
+   "access": "read",
+   "push_needed": false,
+   "checked": "063bef9"
+  },
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "branch": "dev",
+   "role": "issues; work only ready ones handed to me",
+   "access": "read",
+   "push_needed": false,
+   "checked": "fbc6a9b"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "start prompt, facts and product map in cl-1.send.conductor's area",
+   "access": "read",
+   "push_needed": false,
+   "checked": "6217a15b"
+  }
  ],
- "key": {"file": "site/keys/cl-1.send.website.json", "commit": "9ca2725", "signing_fingerprint": "sha256:bd3dce69d33a74c8", "previous_generations": "none"},
+ "key": {
+  "file": "site/keys/cl-1.send.website.json",
+  "commit": "9ca2725",
+  "signing_fingerprint": "sha256:bd3dce69d33a74c8",
+  "previous_generations": "none"
+ },
  "title": "🟢 ⏳ 🌐 cl-1.send.website@dinis (gen 1)",
- "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote here and Dinis's yes before anything paid, a new session or outreach", "cost_line": "now.md: used_tokens and cost_usd from get_session"},
- "recycle": {"mark": 600000, "handover_file": "restart.md", "successor_started_by": "cl-1.send.conductor@dinis"},
- "licence": {"file": "", "commit": "", "state": "not yet asked"},
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote here and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session"
+ },
+ "recycle": {
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k (maestros 700000/700000); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh at 3fe689a",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.send.conductor@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round asked of cl-1.licence-to-operate gen 4 (2026-12-20T22:43Z); JML conditions at Site__Agent__JML 77544fb"
+ },
  "credentials_used": {
-  "used": ["GitHub through the session's git and gh"],
-  "present_not_used": ["Google Drive connector", "Claude Docs connector", "a media-generation MCP connector", "proxy credential for api.mistral.ai", "proxy credential for dev.send.sgraph.ai", "gcloud, gsutil and bq CLIs", "environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN"],
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "a media-generation MCP connector",
+   "proxy credentials for api.mistral.ai and dev.send.sgraph.ai",
+   "gcloud",
+   "gsutil and bq CLIs",
+   "environment variables AWS_ACCESS_KEY_ID",
+   "AWS_SECRET_ACCESS_KEY",
+   "CLOUDSDK_AUTH_ACCESS_TOKEN",
+   "OPENROUTER_API_KEY",
+   "OPEN_ROUTER_KEY",
+   "PT_PILOT_ACCESS_KEY",
+   "SG_SEND_ACCESS_TOKEN (GH_TOKEN and GITHUB_TOKEN used only through git and gh)"
+  ],
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
- "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; state lives in repositories.",
- "updated_at": "2026-12-20T22:45Z"
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-20T22:45Z",
+ "wake": "none scheduled; woken by Dinis or cl-1.send.conductor",
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)"
 }

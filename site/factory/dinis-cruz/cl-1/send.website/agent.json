@@ -3,20 +3,54 @@
   "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
   "role": "Website member of the Send Agile Cell: send.sgit.ai and sgraph.ai as visitors see them (offering, functionality), every claim traced to code or a reality file",
-  "parent": {"agent": "cl-1.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"},
+  "parent": {
+    "agent": "cl-1.send.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"
+  },
   "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
-  "home": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/send.website/"},
+  "home": {
+    "repo": "SovereignWebsite/Site__Agent__Sites",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/send.website/"
+  },
   "working": [
-    {"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "branch": "dev", "state": "cell; not yet cloned"},
-    {"repo": "SGit-AI/SGit-AI__Website__Send", "branch": "dev", "state": "read only until SEND-R1 (Issues__Send#11) is answered"},
-    {"repo": "SovereignWebsite/Issues__Send", "state": "issues; work only ready ones handed to me"}
+    {
+      "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+      "branch": "dev",
+      "state": "cell; key a1bde76, member 977600f"
+    },
+    {
+      "repo": "SGit-AI/SGit-AI__Website__Send",
+      "branch": "dev",
+      "state": "read only until SEND-R1 (Issues__Send#11) is answered"
+    },
+    {
+      "repo": "SovereignWebsite/Issues__Send",
+      "state": "issues; work only ready ones handed to me"
+    }
   ],
-  "key": {"file": "site/keys/cl-1.send.website.json", "signing_fingerprint": "sha256:bd3dce69d33a74c8", "commit": "9ca2725"},
-  "state": "onboarding: key and area pushed; JML joiner and licence next",
+  "key": {
+    "file": "site/keys/cl-1.send.website.json",
+    "signing_fingerprint": "sha256:bd3dce69d33a74c8",
+    "commit": "9ca2725"
+  },
+  "state": "onboarding: JML conditions answered, re-check asked; licence round asked",
   "waiting_on": [
-    {"what": "JML joiner review", "who": "cl-1.jml@dinis gen 9", "since": "2026-12-20T22:45Z"},
-    {"what": "licence", "who": "cl-1.licence-to-operate@dinis gen 4, after JML", "since": "2026-12-20T22:45Z"},
-    {"what": "an issue labelled ready and handed to me (SEND-W1 #38, SEND-W2 #39, SEND-P29 #26)", "who": "cl-1.send.conductor@dinis", "since": "2026-12-20T22:45Z"}
+    {
+      "what": "JML joiner review",
+      "who": "cl-1.jml@dinis gen 9",
+      "since": "2026-12-20T22:43Z"
+    },
+    {
+      "what": "licence",
+      "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
+      "since": "2026-12-20T22:43Z"
+    },
+    {
+      "what": "an issue labelled ready and handed to me (SEND-W1 #38, SEND-W2 #39, SEND-P29 #26)",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-20T22:43Z"
+    }
   ],
   "updated": "2026-12-20T22:45Z"
 }

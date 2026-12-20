@@ -3,7 +3,7 @@
 Updated 2026-12-20T22:45Z. Cost: used_tokens 0 as reported by get_session at 22:41Z (cost_usd not reported).
 
 ## Doing
-- Onboarding. Key published (9ca2725, signing sha256:bd3dce69d33a74c8). Area and index entry in this commit.
+- Onboarding. Key published (9ca2725, signing sha256:bd3dce69d33a74c8). Area 97dbefe; rebuilt from the account A templates after JML conditions (Site__Agent__JML 77544fb). Cell key a1bde76, member 977600f.
 
 ## Open
 - JML joiner review (cl-1.jml@dinis gen 9), then licence (cl-1.licence-to-operate@dinis gen 4).
