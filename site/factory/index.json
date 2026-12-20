@@ -45,6 +45,17 @@
           "now": "/factory/dinis-cruz/cl-1/google-tools/now.md",
           "setup": "/factory/dinis-cruz/cl-1/google-tools/setup.json",
           "restart": "/factory/dinis-cruz/cl-1/google-tools/restart.md"
+        },
+        {
+          "account": "cl-1",
+          "role": "send.website",
+          "agent": "cl-1.send.website@dinis",
+          "generation": 1,
+          "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+          "agent_json": "/factory/dinis-cruz/cl-1/send.website/agent.json",
+          "now": "/factory/dinis-cruz/cl-1/send.website/now.md",
+          "setup": "/factory/dinis-cruz/cl-1/send.website/setup.json",
+          "restart": "/factory/dinis-cruz/cl-1/send.website/restart.md"
         }
       ]
     }

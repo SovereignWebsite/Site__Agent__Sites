@@ -1,0 +1,37 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.send.website@dinis",
+ "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {"agent": "cl-1.send.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R"},
+ "started_at": "2026-12-20T22:41:11Z",
+ "basis": {
+  "words": "Yes, start CL1 send dev and CL1 sell website on this account.",
+  "where": "cl-1.send.conductor gen 1's session, session_018yvwtN5qVuGEcxh5KuyA1R",
+  "when": "2026-12-20 ~22:40 UTC",
+  "seen": "relayed by cl-1.send.conductor in the start prompt, not read at source by me"
+ },
+ "start_prompt": "site/factory/dinis-cruz/cl-1/send.website/start-prompt.md (copy of Site__Agent__Conductor dev site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.website-gen1.md, 6217a15b)",
+ "lane": "the Send website, offering and functionality as visitors see them; claims traced to code or reality files",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Sites", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/send.website/", "access": "push"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/AgileCell__App__SGit-Send", "branch": "dev", "role": "cell", "access": "push, to be attached", "push_needed": true},
+  {"repo": "SGit-AI/SGit-AI__Website__Send", "branch": "dev", "role": "workplace send.sgit.ai", "access": "read", "push_needed": false},
+  {"repo": "SovereignWebsite/Issues__Send", "role": "issues", "access": "comment on handed issues"}
+ ],
+ "key": {"file": "site/keys/cl-1.send.website.json", "commit": "9ca2725", "signing_fingerprint": "sha256:bd3dce69d33a74c8", "previous_generations": "none"},
+ "title": "🟢 ⏳ 🌐 cl-1.send.website@dinis (gen 1)",
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none", "quote_rule": "quote here and Dinis's yes before anything paid, a new session or outreach", "cost_line": "now.md: used_tokens and cost_usd from get_session"},
+ "recycle": {"mark": 600000, "handover_file": "restart.md", "successor_started_by": "cl-1.send.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet asked"},
+ "credentials_used": {
+  "used": ["GitHub through the session's git and gh"],
+  "present_not_used": ["Google Drive connector", "Claude Docs connector", "a media-generation MCP connector", "proxy credential for api.mistral.ai", "proxy credential for dev.send.sgraph.ai", "gcloud, gsutil and bq CLIs", "environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN"],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; state lives in repositories.",
+ "updated_at": "2026-12-20T22:45Z"
+}
