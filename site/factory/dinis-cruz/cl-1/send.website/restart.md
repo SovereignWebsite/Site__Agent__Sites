@@ -5,8 +5,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML joiner review: conditions at Site__Agent__JML 77544fb; area rebuilt from the account A templates, re-check asked of cl-1.jml gen 9.
-- Licence round asked of cl-1.licence-to-operate gen 4.
+- JML passed at dc7166e (Site__Agent__JML b368ff1).
+- Licence waits on ABP and security-accountant reviews, then cl-1.maestro. Issues__Send attached with push (21 Dec).
 - Gap list of claims on send.sgit.ai and sgraph.ai against the facts (gap-list.md here), until a ready issue is handed to me (SEND-W1 #38, SEND-W2 #39, SEND-P29 #26).
 - Cell: key a1bde76 and member entry 977600f in AgileCell__App__SGit-Send; cell.json lead still names cl-8 (cl-1.send.conductor takes it to cl-1.maestro).
 

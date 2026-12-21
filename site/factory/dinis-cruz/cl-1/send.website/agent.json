@@ -26,7 +26,7 @@
     },
     {
       "repo": "SovereignWebsite/Issues__Send",
-      "state": "issues; work only ready ones handed to me"
+      "state": "cloned and attached with push (Dinis, 21 Dec ~13:51Z, relayed); work only ready issues handed to me"
     }
   ],
   "key": {
@@ -34,16 +34,11 @@
     "signing_fingerprint": "sha256:bd3dce69d33a74c8",
     "commit": "9ca2725"
   },
-  "state": "onboarding: JML conditions answered, re-check asked; licence round asked",
+  "state": "JML pass (Site__Agent__JML b368ff1); licence waits on ABP and security-accountant reviews (account C), then cl-1.maestro",
   "waiting_on": [
     {
-      "what": "JML joiner review",
-      "who": "cl-1.jml@dinis gen 9",
-      "since": "2026-12-20T22:43Z"
-    },
-    {
       "what": "licence",
-      "who": "cl-1.licence-to-operate@dinis gen 4, after JML",
+      "who": "cl-1.licence-to-operate@dinis gen 4: ABP and security-accountant reviews (account C), then cl-1.maestro signs",
       "since": "2026-12-20T22:43Z"
     },
     {
@@ -52,5 +47,5 @@
       "since": "2026-12-20T22:43Z"
     }
   ],
-  "updated": "2026-12-20T22:45Z"
+  "updated": "2026-12-21T13:52Z"
 }
