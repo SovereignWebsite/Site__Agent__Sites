@@ -34,18 +34,18 @@
     "signing_fingerprint": "sha256:bd3dce69d33a74c8",
     "commit": "9ca2725"
   },
-  "state": "JML pass (Site__Agent__JML b368ff1); licence waits on ABP and security-accountant reviews (account C), then cl-1.maestro",
+  "state": "licence conditions answered (ABP SW1 to SW3, security S1 to S5, accountant A1 to A3); explainer live in the cell (b1d3fdc, 35484b6); SGit-AI__Website__Send attach waits for Dinis in this session",
   "waiting_on": [
     {
-      "what": "licence",
-      "who": "cl-1.licence-to-operate@dinis gen 4: ABP and security-accountant reviews (account C), then cl-1.maestro signs",
+      "what": "licence: cl-1.licence-to-operate to take the answered conditions, then cl-1.maestro signs",
+      "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-20T22:43Z"
     },
     {
-      "what": "an issue labelled ready and handed to me (SEND-W1 #38, SEND-W2 #39, SEND-P29 #26)",
-      "who": "cl-1.send.conductor@dinis",
-      "since": "2026-12-20T22:43Z"
+      "what": "yes to attach SGit-AI/SGit-AI__Website__Send with push (then #59 v0.2.0 after v0.1.6 is live)",
+      "who": "Dinis Cruz, in this session",
+      "since": "2026-12-22T18:51Z"
     }
   ],
-  "updated": "2026-12-21T13:52Z"
+  "updated": "2026-12-22T18:51Z"
 }

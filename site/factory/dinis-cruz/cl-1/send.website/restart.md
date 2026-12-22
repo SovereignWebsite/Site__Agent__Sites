@@ -5,10 +5,10 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes only them from this file (check-joiner --hash), so keep open items and hand-overs out of them.
 
 ## Open now (keep this block current)
-- JML passed at dc7166e (Site__Agent__JML b368ff1).
-- Licence waits on ABP and security-accountant reviews, then cl-1.maestro. Issues__Send attached with push (21 Dec).
-- Gap list of claims on send.sgit.ai and sgraph.ai against the facts (gap-list.md here), until a ready issue is handed to me (SEND-W1 #38, SEND-W2 #39, SEND-P29 #26).
-- Cell: key a1bde76 and member entry 977600f in AgileCell__App__SGit-Send; cell.json lead still names cl-8 (cl-1.send.conductor takes it to cl-1.maestro).
+- Licence: JML passed (Site__Agent__JML b368ff1, 70862e8); ABP, security and accountant conditions answered (22 Dec); cl-1.licence-to-operate then cl-1.maestro.
+- SGit-AI/SGit-AI__Website__Send: attach waits for Dinis's yes in this session; then #59 v0.2.0 after v0.1.6 is live (see now.md).
+- Explainer in the cell: site/admin/how-it-works/ (b1d3fdc, 35484b6).
+- Gap list of claims on send.sgit.ai and sgraph.ai against the facts, when time allows.
 
 ## After every compaction
 The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compact.sh) prints this list; if it did not fire, do it by hand:

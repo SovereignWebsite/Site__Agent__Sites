@@ -14,7 +14,14 @@
   "where": "cl-1.send.conductor gen 1's session, session_018yvwtN5qVuGEcxh5KuyA1R",
   "when": "2026-12-20T22:39:57Z",
   "event": "2ac5f507-d3fb-8f25-a8a7-d678ada33779",
-  "seen": "relayed by cl-1.send.conductor in the start prompt (not read first hand); time and event id as read at source by cl-1.jml gen 9 (Site__Agent__JML 77544fb, 3d398fe)"
+  "seen": "relayed by cl-1.send.conductor in the start prompt (not read first hand); time and event id as read at source by cl-1.jml gen 9 (Site__Agent__JML 77544fb, 3d398fe)",
+  "lane_confirmed": {
+   "words": "Yes, I confirm the lanes.",
+   "where": "cl-1.maestro's session, session_018yvwtQ8JszmVNHVrwRPTPC",
+   "when": "2026-12-22T18:48:01Z",
+   "event": "de6ded86-32fc-85ce-bfb0-b59902bf3552",
+   "seen": "read at source by me with get_event (2026-12-22T18:5xZ); cl-1.maestro says this confirms this agent's lane (ABP condition SW1)"
+  }
  },
  "start_prompt": "site/factory/dinis-cruz/cl-1/send.website/start-prompt.md (copy of Site__Agent__Conductor dev site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.website-gen1.md, 6217a15b)",
  "lane": "the Send website, offering and functionality as visitors see them; claims traced to code or reality files",
@@ -45,7 +52,8 @@
    "role": "workplace send.sgit.ai, read only until SEND-R1 (Issues__Send#11) is answered",
    "access": "read",
    "push_needed": false,
-   "checked": "063bef9"
+   "checked": "063bef9",
+   "state": "Dinis named this agent as trusted for dev (Issues__Send#11, relayed by cl-1.send.conductor 2026-12-22T15:05Z); attach waits for Dinis's yes in this session; then branch only, nothing to dev or main without his go-ahead"
   },
   {
    "repo": "SovereignWebsite/Issues__Send",
@@ -54,7 +62,8 @@
    "access": "push",
    "push_needed": true,
    "checked": "fbc6a9b",
-   "basis": "Dinis in cl-1.send.conductor's session, 2026-12-21T13:51:24Z, event d531b79b-34ca-4f33-bc48-3aa6eb2e7b95: \"every agent here *.send.* should (and need to) clone and attach to that send repo\" (relayed by cl-1.send.conductor; time and event id read at source by cl-1.jml gen 9, not by me); add_repo push at 2026-12-21T13:51Z"
+   "basis": "Dinis in cl-1.send.conductor's session, 2026-12-21T13:51:24Z, event d531b79b-34ca-4f33-bc48-3aa6eb2e7b95: \"every agent here *.send.* should (and need to) clone and attach to that send repo\" (relayed by cl-1.send.conductor; time and event id read at source by cl-1.jml gen 9, not by me); add_repo push at 2026-12-21T13:51Z",
+   "use_bound": "new issues, my own signed comments and my own claim label only; no edits or closes of others' issues or comments, no forms, templates, labels, README, setup or files (security condition S1)"
   },
   {
    "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -76,7 +85,8 @@
   "owner": "Dinis Cruz",
   "paid_tools": "none",
   "quote_rule": "quote here and Dinis's yes before anything paid, a new session or outreach",
-  "cost_line": "now.md: used_tokens and cost_usd from get_session"
+  "cost_line": "now.md: used_tokens and cost_usd from get_session",
+  "parallel_attempts": "each attempt's tokens and USD in its hand-back (A3)"
  },
  "recycle": {
   "mark": 600000,
@@ -91,7 +101,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round asked of cl-1.licence-to-operate gen 4 (2026-12-20T22:43Z); JML conditions at Site__Agent__JML 77544fb"
+  "state": "reviews back: JML pass (Site__Agent__JML b368ff1, 70862e8); ABP and security-accountant conditions (Site__Agent__Maestro dev account-c/licence/) answered in this commit; then cl-1.maestro signs"
  },
  "credentials_used": {
   "used": [
@@ -115,7 +125,9 @@
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-21T13:53Z",
+ "updated_at": "2026-12-22T18:51Z",
  "wake": "none scheduled; woken by Dinis or cl-1.send.conductor",
- "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)"
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "model": "the session's configured model, worker role (no product or family name here)",
+ "secrets_incidents": []
 }
