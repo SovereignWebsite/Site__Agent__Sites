@@ -34,18 +34,18 @@
     "signing_fingerprint": "sha256:bd3dce69d33a74c8",
     "commit": "9ca2725"
   },
-  "state": "licence conditions answered (ABP SW1 to SW3, security S1 to S5, accountant A1 to A3); explainer live in the cell (b1d3fdc, 35484b6); SGit-AI__Website__Send attach waits for Dinis in this session",
+  "state": "v0.1.8 live (who it is for: logins, AI agents); #246 ready as v0.1.10 (branch send-246-words, not merged); recycle due: 487k tokens",
   "waiting_on": [
     {
-      "what": "licence: cl-1.licence-to-operate to take the answered conditions, then cl-1.maestro signs",
+      "what": "licence: cl-1.maestro to sign after the loop block",
       "who": "cl-1.licence-to-operate@dinis gen 4",
       "since": "2026-12-20T22:43Z"
     },
     {
-      "what": "yes to attach SGit-AI/SGit-AI__Website__Send with push (then #59 v0.2.0 after v0.1.6 is live)",
-      "who": "Dinis Cruz, in this session",
-      "since": "2026-12-22T18:51Z"
+      "what": "a successor (gen 2) to take #255; this session is near the 600k recycle mark",
+      "who": "cl-1.send.conductor@dinis",
+      "since": "2026-12-23T01:36Z"
     }
   ],
-  "updated": "2026-12-22T18:51Z"
+  "updated": "2026-12-23T01:36Z"
 }

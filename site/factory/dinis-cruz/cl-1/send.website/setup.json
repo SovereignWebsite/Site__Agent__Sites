@@ -49,11 +49,12 @@
   {
    "repo": "SGit-AI/SGit-AI__Website__Send",
    "branch": "dev",
-   "role": "workplace send.sgit.ai, read only until SEND-R1 (Issues__Send#11) is answered",
-   "access": "read",
-   "push_needed": false,
-   "checked": "063bef9",
-   "state": "Dinis named this agent as trusted for dev (Issues__Send#11, relayed by cl-1.send.conductor 2026-12-22T15:05Z); attach waits for Dinis's yes in this session; then branch only, nothing to dev or main without his go-ahead"
+   "role": "workplace send.sgit.ai: the group pages (#229) and their words (#246)",
+   "access": "push",
+   "push_needed": true,
+   "checked": "8a60b07",
+   "state": "attached with push 2026-12-22 ~23:07Z; v0.1.8 merged to dev f19cae2 at 23:27Z (on his words; v0.1.7 first, per cl-1.send.conductor); branches are mine only: send-229-group-pages, send-246-words. No merge without his yes for that release.",
+   "basis": "Dinis in this session, 2026-12-22 ~23:05Z: \"Yes, you may attach SGit-AI/SGit-AI__Website__Send with push access. Build the six pages of issue 229 on a branch, after the new home page. Nothing goes live without my yes.\", then \"Sorry, you can merge into dev as they are done\""
   },
   {
    "repo": "SovereignWebsite/Issues__Send",
@@ -125,7 +126,7 @@
   "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
  },
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-22T18:51Z",
+ "updated_at": "2026-12-23T01:36Z",
  "wake": "none scheduled; woken by Dinis or cl-1.send.conductor",
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "model": "the session's configured model, worker role (no product or family name here)",
